@@ -1,0 +1,15 @@
+{
+  "torchEnabled": true,
+  "soulTorchEnabled": true,
+  "copperTorchEnabled": true,
+  "redstoneTorchEnabled": false,
+  "flintAndSteelEnabled": true,
+  "torchConsumable": true,
+  "torchConsumeChance": 10,
+  "burnSpreadable": true,
+  "spreadChance": 25,
+  "stringDropEnabled": true,
+  "stringDropChance": 5,
+  "gunpowderDropEnabled": false,
+  "gunpowderDropChance": 5
+}

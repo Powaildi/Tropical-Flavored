@@ -1,0 +1,16 @@
+{
+  "cleanSleep": {
+    "enabled": true,
+    "sleepChatPreviewEnabled": false,
+    "sleepChatPreviewLines": 3
+  },
+  "sleepOverlay": {
+    "opacity": 0,
+    "scrollStep": 20
+  },
+  "sleepCamera": {
+    "enabled": true,
+    "horizontalLookLimit": 85,
+    "verticalLookLimit": 90
+  }
+}

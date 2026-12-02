@@ -1,0 +1,11 @@
+{
+    "enchantment.improved_exp.hungry.desc":"(新) 不能从食物中恢复生命",
+
+	"enchantment.scythes_vanilla.soul_devourer.desc": "用镰刀杀死怪物可以治疗你 1、2 或 3 颗心\n（几率分别为 40%、60% 或 80%，取决于等级）。",
+	"enchantment.scythes_vanilla.grim_harvest.desc": "击杀可赋予死神收割效果：\n短时间内获得额外速度和伤害抗性。\n等级越高触发越频繁、持续时间越长。",
+	"enchantment.scythes_vanilla.eclipse.desc": "在夜晚、完全黑暗、下界和末地中对亡灵造成额外伤害。\n与亡灵杀手不兼容。",
+	"enchantment.scythes_vanilla.reapers_step.desc": "右键向前冲刺，对路径上的一切造成伤害。\n消耗耐久，1.5 秒后充能；等级越高伤害越大。\n如果镰刀会因此损坏则不会触发。\n副手持有盾牌时，潜行+右键冲刺；使用重型镰刀时变为地震猛击：\n跃起（或俯冲）并砸下，对周围一切造成伤害并击退。",
+	"enchantment.scythes_vanilla.reaping.desc": "破坏完全成熟的作物时，收割3×3的成熟作物并全部补种。\n时运有效。潜行可破坏单个作物。\n由农民出售，也可在村庄房屋箱子中找到附魔书。",
+    "enchantment.scythes_vanilla.withering.desc": "近战攻击有几率施加凋零效果，持续 3-5 秒\n（I 级 20%，II 级 35%）。\n与火焰附加不兼容。",
+    "enchantment.scythes_vanilla.reaper_curse.desc": "手持此镰刀时，你无法通过食物恢复生命。\n你仍然可以通过击杀（噬魂）、药水或金苹果来治疗。"
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Powaildi",
+      "uniqueId": "62d8462a-90fc-4b94-a65d-cbd2ac9eefdf"
+    },
+    "time": 1796201570472,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/jpQYGsWhtm"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Powaildi",
+      "uniqueId": "62d8462a-90fc-4b94-a65d-cbd2ac9eefdf"
+    },
+    "time": 1796181499112,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/Oc0PcRYY95"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Powaildi",
+      "uniqueId": "62d8462a-90fc-4b94-a65d-cbd2ac9eefdf"
+    },
+    "time": 1796180983672,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/jauHdqnOu6"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Powaildi",
+      "uniqueId": "62d8462a-90fc-4b94-a65d-cbd2ac9eefdf"
+    },
+    "time": 1796144184266,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/3vM21jd2k1"
+    }
+  }
+]

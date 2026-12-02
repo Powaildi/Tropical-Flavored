@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "cycleTimeMs": 5000,
+  "randomOrder": true,
+  "randomStart": true,
+  "title": "Tip:",
+  "titleColor": "#E8C547",
+  "textColor": "#FFFFFF",
+  "yOffset": 0,
+  "tips": [
+    "Campfires can heal you over time.",
+    "You may need a safe place to sleep. Press Esc to get up.",
+    "Monsters can break soft blocks and place dirt blocks",
+    "Effects related to hunger are changed now.",
+    "Spears are easy to use now.",
+    "Grappling Hooks are better in offhand.",
+    "Repairing items in anvil no longer increases xp cost.",
+    "You can toggle datapacks and experimental features in game, in World Options",
+    "Minecarts are faster and chainable.",
+    "Hold {keybind:key.use} to throw glow sticks.",
+    "Press {keybind:key.sneak} + {keybind:key.drop} to drop a stack of items.",
+    "Press {keybind:key.sneak} + double {keybind:key.drop} to drop all the same items.",
+    "Press {keybind:key.kinetic.dash} to dash. Press {keybind:key.sneak} during dash to slide",
+    "Press {keybind:key.sprint} to run only.",
+    "Hold {keybind:key.kinetic.wall_jump} to cling to walls. Then Press {keybind:key.jump} to jump.",
+    "Hold {keybind:key.veinminer_client.hold} to mine veins.",
+    "Press {keybind:key.craftingtweaks.compress_all} to compact items in inventory, including 3x3 recipes."
+  ]
+}

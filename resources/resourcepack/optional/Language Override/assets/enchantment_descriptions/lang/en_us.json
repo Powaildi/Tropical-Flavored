@@ -1,0 +1,11 @@
+{
+    "enchantment.improved_exp.hungry.desc":"(NEW) The wearer can't regenerate from food.",
+
+	"enchantment.scythes_vanilla.soul_devourer.desc": "Killing a monster with the scythe can heal you 1, 2 or 3 hearts\n (40%, 60% or 80% chance, depending on the level).",
+	"enchantment.scythes_vanilla.grim_harvest.desc": "Kills can grant Grim Harvest: \nextra speed and damage resistance for a few seconds. \nHigher levels trigger more often and last longer.",
+	"enchantment.scythes_vanilla.eclipse.desc": "Extra damage against undead at night, \nin total darkness, and always in the Nether and the End. \nIncompatible with Smite.",
+	"enchantment.scythes_vanilla.reapers_step.desc": "Right-click to dash forward, \ndamaging everything in your path.\n Costs durability and recharges in 1.5 seconds; \nhigher levels hit harder. \nIt won't activate if the scythe would break. \nWith a shield in your off-hand, sneak + right-click to dash. \nWith the Heavy Scythe it becomes a Seismic Slam: \nleap (or dive) and crash down, \ndamaging and knocking back everything around you.",
+	"enchantment.scythes_vanilla.reaping.desc": "Breaking a fully grown crop \nalso harvests the grown crops around it (3×3) and replants them all. \nFortune works. Sneak to break a single crop. \nSold by Farmers and found as a book in village house chests.",
+	"enchantment.scythes_vanilla.withering.desc": "Melee hits have a chance to inflict Wither for 3-5 seconds \n(20% at level I, 35% at level II). \nIncompatible with Fire Aspect.",
+	"enchantment.scythes_vanilla.reaper_curse.desc": "While you hold this scythe you don't regenerate health from food. \nYou can still heal by killing (Soul Devourer), \nwith potions or golden apples."
+}

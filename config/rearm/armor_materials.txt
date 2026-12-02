@@ -1,0 +1,14 @@
+These are all the armor materials for which you can override the total defense value by adding them to the "Total armor overrides" setting inside the mod configuration.
+
+minecraft:leather
+minecraft:copper
+minecraft:chainmail
+minecraft:iron
+minecraft:gold
+minecraft:diamond
+minecraft:turtle_scute
+minecraft:netherite
+minecraft:armadillo_scute
+create:copper
+create:cardboard
+create:netherite

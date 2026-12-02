@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "port": 7903,
+  "validator": {
+    "uuids": [],
+    "if": {
+      "password": "6a0c9f06-fcab-4d06-b2e9-03439ceda39f",
+      "type": "password"
+    },
+    "type": "if"
+  }
+}

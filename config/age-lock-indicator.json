@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "showMode": "ON_CROUCH",
+  "iconStyle": "GOLDEN_DANDELION",
+  "namedBabyMobMode": false,
+  "showThroughWalls": false,
+  "renderDistance": 16,
+  "heightMode": "DEFAULT",
+  "customHeightOffset": 0.65
+}

@@ -1,0 +1,4 @@
+key.punchy.inspect
+key.punchy.triggerable.hyperpunchy_map_look
+key.punchy.triggerable.punchy_sword_inspect_old
+key.punchy.triggerable.punchy_sword_inspect_rework

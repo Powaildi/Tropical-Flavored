@@ -1,0 +1,39 @@
+{
+    "cooldown": 20,
+    "mustSneak": false,
+    "delay": 0,
+    "maxChain": 128,
+    "needCorrectTool": true,
+    "searchRadius": 1,
+    "permissionRestricted": false,
+    "mergeItemDrops": false,
+    "autoUpdate": false,
+    "decreaseDurability": true,
+    "hungerPerBlock": 0.1,
+    "miningSpeedModifier": 1.0,
+    "separateGroupMining": false,
+    "minEnchantLevel": 0,
+    "dontDisplayUpdatesAndIWillNotAskForSupportBeforeUpdatingISwear": false,
+    "debug": false,
+    "client": {
+        "allow": true,
+        "require": false,
+        "translucentBlockHighlight": true,
+        "allBlocks": true,
+        "allowClientGroups": true,
+        "overrides": {
+            "cooldown": null,
+            "mustSneak": null,
+            "delay": null,
+            "maxChain": null,
+            "needCorrectTool": null,
+            "searchRadius": null,
+            "permissionRestricted": null,
+            "decreaseDurability": null,
+            "hungerPerBlock": null,
+            "miningSpeedModifier": null,
+            "separateGroupMining": null,
+            "minEnchantLevel": null
+        }
+    }
+}

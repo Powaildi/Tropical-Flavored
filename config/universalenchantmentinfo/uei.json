@@ -1,0 +1,40 @@
+{
+  "scrollSpeed": 1.0,
+  "textScrollSpeedMultiplier": 1.0,
+  "maxApplicableSlots": 4,
+  "lookupEnchantmentsByItem": true,
+  "lookupItemEnchantments": true,
+  "blacklistedMods": [],
+  "blacklistedEnchantments": [],
+  "applicableItemSort": "REGISTRY",
+  "useTextForBooleans": false,
+  "showRarity": true,
+  "showMaxLevel": true,
+  "showTreasure": true,
+  "showTradeable": true,
+  "showCurse": true,
+  "showDiscoverable": true,
+  "showEnchantingTable": true,
+  "showEnchantingPower": true,
+  "showInfoTooltips": true,
+  "rarityColorCommon": 16777215,
+  "rarityColorUncommon": 16777045,
+  "rarityColorRare": 5592575,
+  "rarityColorEpic": 16733695,
+  "sectionOrder": [
+    "DESCRIPTION",
+    "INFO_LINES",
+    "APPLIES_TO",
+    "EXCLUSIVES"
+  ],
+  "infoOrder": [
+    "RARITY",
+    "MAX_LEVEL",
+    "TREASURE",
+    "TRADEABLE",
+    "CURSE",
+    "DISCOVERABLE",
+    "ENCHANTING_TABLE",
+    "ENCHANTING_POWER"
+  ]
+}

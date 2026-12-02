@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "maxAscentMultiplier": 3.0,
+  "maxDescentMultiplier": 4.0,
+  "deadZoneDegrees": 15.0,
+  "rampCurve": "SMOOTH",
+  "affectScaffolding": true,
+  "disableAccelerationCurves": false,
+  "maxVerticalSpeedCap": 0.0
+}

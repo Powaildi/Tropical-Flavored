@@ -1,0 +1,7 @@
+{
+  "minecraft:lava": {
+    "burntime": 5000,
+    "superheattime": 0,
+    "amountRequired": 81000
+  }
+}

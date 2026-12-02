@@ -1,0 +1,418 @@
+{
+  "globalEnabled": true,
+  "swingEnabled": true,
+  "hitEnabled": true,
+  "selectEnabled": true,
+  "useEnabled": true,
+  "builtinPackEnabled": true,
+  "swingVolume": 1.6,
+  "hitVolume": 2.0,
+  "selectVolume": 1.0,
+  "useVolume": 1.5,
+  "debugLogging": false,
+  "weaponMappings": {},
+  "blacklist": [],
+  "materialCategories": [],
+  "swing": {
+    "dagger": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "scythe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "trident": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "sickle": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "mace": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "pickaxe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "shovel": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "staff": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "axe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "whip": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "sword": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "spear": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "katana": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "empty_hand": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "club": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "rods": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "gauntlet": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "glaive": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "hoe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    }
+  },
+  "hit": {
+    "dagger": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "scythe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "trident": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "sickle": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "mace": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "weapon_n_tool": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "staff": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "whip": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "spear": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "katana": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "empty_hand": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "club": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "gauntlet": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "glaive": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    }
+  },
+  "select": {
+    "dagger": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "scythe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "trident": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "crossbow": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "sickle": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "mace": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "pickaxe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "shovel": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "staff": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "bow": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "axe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "whip": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "sword": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "spear": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "katana": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "club": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "gauntlet": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "glaive": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "hoe": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    }
+  },
+  "use": {
+    "trident": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "bow": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    }
+  },
+  "vanilla": {
+    "item": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    },
+    "entity": {
+      "enabled": true,
+      "volume": 1.0,
+      "pitch": 1.0,
+      "pitchVariance": 0.2,
+      "cooldown": 0
+    }
+  }
+}

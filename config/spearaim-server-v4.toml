@@ -1,0 +1,55 @@
+
+[fixes]
+# Let the client run the hit scan; the server only validates the reported hits leniently.
+# Fixes having to lead fast targets: remote entities are rendered with up to 3 ticks
+# of interpolation lag, so the crosshair points at a stale position while the server
+# scans against the true one. Off = vanilla server-side rescan.
+clientAuthoritativeAim = true
+# Fix when KineticWeapon#damageEntities calls rememberStabbedEntity.
+# Vanilla locks the target into its contactCooldownTicks window before the three
+# sub-checks run, so a tick that lands no effect at all still burns the cooldown.
+# On = only lock once stabAttack actually returns true.
+cooldownOrderFix = true
+# Whether a non-jab swing keeps the spear's own (long) swing duration.
+# A spear's SWING_ANIMATION duration is attackDuration*20 (23 ticks for netherite);
+# ordinary items use 6. False matches current vanilla; true keeps the heavy feel.
+# This lives in the server config rather than the client one because the duration
+# gates when swing() broadcasts ClientboundAnimatePacket - both sides must agree.
+slowSwingWithSpear = false
+# Restore the Knockback enchantment on spear charge attacks against players.
+# 26.1 passed base + enchantment to Player#causeExtraKnockback in one call; 26.2 split
+# it into two. That method's player-only tail sends the velocity packet and clears
+# hurtMarked, so it fires at most once per attack - the second call, carrying the
+# enchantment, never reaches the target's client. Mobs and swords are unaffected.
+# This merges the pair back into a single call.
+spearKnockbackEnchantFix = true
+# Give spears the sprint knockback bonus, for both jabs and charge attacks.
+# Player#attack adds +0.5F for a sword when sprinting at full attack strength;
+# Player#stabAttack uses a bare 0.4F and never checks sprinting, so a sprinting
+# player gets no bonus from a spear at all. Bedrock applies it to both, and this
+# follows Bedrock. The attack-strength half of the sword's condition is omitted
+# on purpose: a spear cannot jab below full charge (MINIMUM_ATTACK_CHARGE is 1.0),
+# and a charge attack does not consult attack strength.
+spearSprintKnockback = true
+# Whether a spear jab/charge keeps the player sprinting after the attack.
+# Vanilla stops sprinting inside Player#causeExtraKnockback. Off = vanilla; on = spear attacks keep sprinting.
+spearStabKeepsSprinting = false
+# Whether sprinting is allowed while a spear is raised/charging.
+# Vanilla blocks sprinting while using any item. Off = vanilla; on = spears are exempt from the slow-use sprint block.
+allowSprintWhileCharging = false
+
+[leniency]
+# Outer sanity bound in blocks for a client-reported target, measured from the
+# attacker's eye to the target's bounding box.
+# This is deliberately not a reach check. Target selection belongs to the client
+# by design, so re-deciding reach here could only ever overrule that choice, and
+# at elytra speed the server's geometry no longer matches what the client saw.
+# Everything that actually governs the outcome still runs server-side.
+sanityMaxDistance = 32.0
+# How many ticks a client report stays fresh. Older reports fall back to the vanilla server-side scan.
+maxReportAgeTicks = 3
+# Maximum entity ids accepted in one report. Purely a decode-side sanity cap.
+maxReportedEntities = 64
+# Optional view-cone bound in degrees. 180 disables it and is the recommended value.
+# Do not treat a target behind the attacker as an obviously bogus report.
+maxAngleDegrees = 180.0

@@ -1,0 +1,12 @@
+{
+  "convertible_unification": {
+    "_comment_recipes": "Whether to register 1-to-1 shapeless conversion recipes for items in \u0027convertible\u0027 / 是否注册1对1配方",
+    "enableRecipes": true,
+    "_comment_lootTables": "Whether to register a unified loot table for items in \u0027convertible\u0027 / 是否注册统合战利品表",
+    "enableLootTables": true
+  },
+  "loot_injection": {
+    "_comment": "Enable custom loot additions and bundled packs; restart to apply pack changes / 同时控制自定义战利品添加及 packs 数据包导入；数据包开关需重启",
+    "enableLootAdditionsAndPacks": true
+  }
+}

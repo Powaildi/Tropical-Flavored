@@ -1,0 +1,16 @@
+{
+  "fallDamageMultiplier": 0.5,
+  "fallDamageThreshold": 20,
+  "speedMultiplierHorizontal": 0.3,
+  "speedMultiplierVertical": 0.7,
+  "modifyPathFinding": true,
+  "playerOnly": false,
+  "alwaysNotViewBlocking": true,
+  "alwaysLeafWalking": false,
+  "headHitter": false,
+  "sounds": {
+    "playerOnly": true,
+    "volume": 1.0
+  },
+  "leafWalkerEnabled": true
+}

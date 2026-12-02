@@ -1,0 +1,43 @@
+{
+  "tierPlayerLevel": [
+    5,
+    15,
+    30
+  ],
+  "tierBookshelves": [
+    0,
+    8,
+    15
+  ],
+  "tierMaxMainLevel": [
+    2,
+    3,
+    0
+  ],
+  "tierMaxExtras": [
+    0,
+    1,
+    2
+  ],
+  "tierMaxExtraLevel": [
+    1,
+    1,
+    2
+  ],
+  "materialCostByLevel": [
+    1,
+    2,
+    3,
+    5,
+    8
+  ],
+  "catalystsPerEnchant": 1,
+  "extraChance": 0.5,
+  "xpPerEnchantmentLevel": 2,
+  "resonanceRadius": 4,
+  "resonanceBelow": 1,
+  "resonanceAbove": 3,
+  "resonanceWeightPerBook": 10,
+  "resonanceMaxBooksPerEnchantment": 6,
+  "chiseledShelfMinBooks": 3
+}

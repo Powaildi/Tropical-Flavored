@@ -1,0 +1,11 @@
+
+[visuals]
+# Only play the spear jab swing animation for an actual jab.
+# Matches MC-302661 / MC-302687 (fixed in 26.3 Snapshot 7): the animation type is
+# looked up at render time from whatever is held with no notion of what caused the swing.
+jabAnimationOnlyOnAttack = false
+# Play the hit sound and hit-feedback animation on every charge hit, with no
+# cross-tick merging. Vanilla's LivingEntity#onKineticHit gates on
+# gameTime - lastFeedback > 10; sound and visuals share that one timestamp, so a
+# suppressed hit loses both.
+chargeFeedbackEveryHit = true

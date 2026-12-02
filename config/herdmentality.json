@@ -1,0 +1,13 @@
+{
+  "affects_neutral_mobs": {
+    "//": "Should the mod also apply to neutral mobs?",
+    "//default": true,
+    "value": true
+  },
+  "range": {
+    "//": "How many blocks away should similar mobs be alerted?",
+    "//range": ">=0.0 AND <=512.0",
+    "//default": 8.0,
+    "value": 8.0
+  }
+}

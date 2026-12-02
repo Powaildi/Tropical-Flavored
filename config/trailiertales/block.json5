@@ -1,0 +1,24 @@
+{
+	"suspiciousBlocks": {
+		"smoothAnimations": true,
+		"accessibilityParticles": false,
+	},
+	"coffin": {
+		"ignoreDoMobSpawningGamerule": false,
+		"wobbling": true,
+		"wobbleActivation": true,
+		"wobbleLoot": false,
+		"wobblePotion": false,
+		"wobbleExperienceBottle": false,
+	},
+	"blockSounds": {
+		"unpolishedBricksSounds": true,
+		"polishedBricksSounds": true,
+		"polishedSounds": true,
+		"polishedBasaltSounds": true,
+		"polishedDeepslateSounds": true,
+		"polishedTuffSounds": true,
+		"polishedCalciteSounds": true,
+		"calciteBricksSounds": true,
+	},
+}

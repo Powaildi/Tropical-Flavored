@@ -1,0 +1,180 @@
+# Master switch. False leaves every spear stat exactly as vanilla.
+enableTuning = true
+
+[common]
+# Ticks before the same target can be hit again by a charge. Vanilla hardcodes 10.
+contactCooldownTicks = 10
+# KineticWeapon.forwardMovement. Vanilla 0.38. damageEntities never reads it, so changing this most likely does nothing.
+forwardMovement = 0.38
+# Minimum survival attack distance. Vanilla 2.0
+minReach = 2.0
+# Maximum survival attack distance. Vanilla 4.5
+maxReach = 4.5
+# Minimum creative attack distance. Vanilla 2.0
+minCreativeReach = 2.0
+# Maximum creative attack distance. Vanilla 6.5
+maxCreativeReach = 6.5
+# Hitbox inflation used by the scan. Vanilla 0.125
+hitboxMargin = 0.125
+# Distance factor applied when a mob holds the spear. Vanilla 0.5
+mobFactor = 0.5
+# Attack charge required to jab. Vanilla 1.0 means the cooldown must be full. Set to 0 to remove the charge requirement.
+minimumAttackCharge = 1.0
+# Whether a jab always knocks back. Vanilla true.
+jabDealsKnockback = true
+# Whether a jab can dismount riders. Vanilla false - only a charge can.
+jabDismounts = false
+
+[materials.wooden_spear]
+# Attack cycle in seconds. Drives both SWING_ANIMATION length and the ATTACK_SPEED modifier.
+attackDuration = 0.6499999761581421
+# Charge damage factor: bonus damage = floor(relativeSpeed * this).
+damageMultiplier = 0.699999988079071
+# Charge wind-up in seconds. No hit check happens at all before this elapses.
+delay = 0.75
+# Length of the dismount window in seconds, measured after the wind-up.
+dismountTime = 5.0
+# Attacker speed required to dismount, in blocks/second.
+dismountThreshold = 14.0
+# Length of the knockback window in seconds.
+knockbackTime = 10.0
+# Attacker speed required for knockback, in blocks/second. Vanilla uses 5.1 for all seven materials.
+knockbackThreshold = 5.099999904632568
+# Length of the damage window in seconds.
+damageTime = 15.0
+# Relative speed required to deal damage, in blocks/second. Vanilla uses 4.6 for all seven materials.
+damageThreshold = 4.599999904632568
+# Override the ATTACK_DAMAGE bonus. -1 keeps the ToolMaterial value.
+attackDamageOverride = -1.0
+
+[materials.stone_spear]
+# Attack cycle in seconds. Drives both SWING_ANIMATION length and the ATTACK_SPEED modifier.
+attackDuration = 0.75
+# Charge damage factor: bonus damage = floor(relativeSpeed * this).
+damageMultiplier = 0.8199999928474426
+# Charge wind-up in seconds. No hit check happens at all before this elapses.
+delay = 0.699999988079071
+# Length of the dismount window in seconds, measured after the wind-up.
+dismountTime = 4.5
+# Attacker speed required to dismount, in blocks/second.
+dismountThreshold = 13.0
+# Length of the knockback window in seconds.
+knockbackTime = 9.0
+# Attacker speed required for knockback, in blocks/second. Vanilla uses 5.1 for all seven materials.
+knockbackThreshold = 5.099999904632568
+# Length of the damage window in seconds.
+damageTime = 13.75
+# Relative speed required to deal damage, in blocks/second. Vanilla uses 4.6 for all seven materials.
+damageThreshold = 4.599999904632568
+# Override the ATTACK_DAMAGE bonus. -1 keeps the ToolMaterial value.
+attackDamageOverride = -1.0
+
+[materials.copper_spear]
+# Attack cycle in seconds. Drives both SWING_ANIMATION length and the ATTACK_SPEED modifier.
+attackDuration = 0.8500000238418579
+# Charge damage factor: bonus damage = floor(relativeSpeed * this).
+damageMultiplier = 0.8199999928474426
+# Charge wind-up in seconds. No hit check happens at all before this elapses.
+delay = 0.6499999761581421
+# Length of the dismount window in seconds, measured after the wind-up.
+dismountTime = 4.0
+# Attacker speed required to dismount, in blocks/second.
+dismountThreshold = 12.0
+# Length of the knockback window in seconds.
+knockbackTime = 8.25
+# Attacker speed required for knockback, in blocks/second. Vanilla uses 5.1 for all seven materials.
+knockbackThreshold = 5.099999904632568
+# Length of the damage window in seconds.
+damageTime = 12.5
+# Relative speed required to deal damage, in blocks/second. Vanilla uses 4.6 for all seven materials.
+damageThreshold = 4.599999904632568
+# Override the ATTACK_DAMAGE bonus. -1 keeps the ToolMaterial value.
+attackDamageOverride = -1.0
+
+[materials.iron_spear]
+# Attack cycle in seconds. Drives both SWING_ANIMATION length and the ATTACK_SPEED modifier.
+attackDuration = 0.949999988079071
+# Charge damage factor: bonus damage = floor(relativeSpeed * this).
+damageMultiplier = 0.949999988079071
+# Charge wind-up in seconds. No hit check happens at all before this elapses.
+delay = 0.6000000238418579
+# Length of the dismount window in seconds, measured after the wind-up.
+dismountTime = 2.5
+# Attacker speed required to dismount, in blocks/second.
+dismountThreshold = 11.0
+# Length of the knockback window in seconds.
+knockbackTime = 6.75
+# Attacker speed required for knockback, in blocks/second. Vanilla uses 5.1 for all seven materials.
+knockbackThreshold = 5.099999904632568
+# Length of the damage window in seconds.
+damageTime = 11.25
+# Relative speed required to deal damage, in blocks/second. Vanilla uses 4.6 for all seven materials.
+damageThreshold = 4.599999904632568
+# Override the ATTACK_DAMAGE bonus. -1 keeps the ToolMaterial value.
+attackDamageOverride = -1.0
+
+[materials.golden_spear]
+# Attack cycle in seconds. Drives both SWING_ANIMATION length and the ATTACK_SPEED modifier.
+attackDuration = 0.949999988079071
+# Charge damage factor: bonus damage = floor(relativeSpeed * this).
+damageMultiplier = 0.699999988079071
+# Charge wind-up in seconds. No hit check happens at all before this elapses.
+delay = 0.699999988079071
+# Length of the dismount window in seconds, measured after the wind-up.
+dismountTime = 3.5
+# Attacker speed required to dismount, in blocks/second.
+dismountThreshold = 13.0
+# Length of the knockback window in seconds.
+knockbackTime = 8.5
+# Attacker speed required for knockback, in blocks/second. Vanilla uses 5.1 for all seven materials.
+knockbackThreshold = 5.099999904632568
+# Length of the damage window in seconds.
+damageTime = 13.75
+# Relative speed required to deal damage, in blocks/second. Vanilla uses 4.6 for all seven materials.
+damageThreshold = 4.599999904632568
+# Override the ATTACK_DAMAGE bonus. -1 keeps the ToolMaterial value.
+attackDamageOverride = -1.0
+
+[materials.diamond_spear]
+# Attack cycle in seconds. Drives both SWING_ANIMATION length and the ATTACK_SPEED modifier.
+attackDuration = 1.0499999523162842
+# Charge damage factor: bonus damage = floor(relativeSpeed * this).
+damageMultiplier = 1.0750000476837158
+# Charge wind-up in seconds. No hit check happens at all before this elapses.
+delay = 0.5
+# Length of the dismount window in seconds, measured after the wind-up.
+dismountTime = 3.0
+# Attacker speed required to dismount, in blocks/second.
+dismountThreshold = 10.0
+# Length of the knockback window in seconds.
+knockbackTime = 6.5
+# Attacker speed required for knockback, in blocks/second. Vanilla uses 5.1 for all seven materials.
+knockbackThreshold = 5.099999904632568
+# Length of the damage window in seconds.
+damageTime = 10.0
+# Relative speed required to deal damage, in blocks/second. Vanilla uses 4.6 for all seven materials.
+damageThreshold = 4.599999904632568
+# Override the ATTACK_DAMAGE bonus. -1 keeps the ToolMaterial value.
+attackDamageOverride = -1.0
+
+[materials.netherite_spear]
+# Attack cycle in seconds. Drives both SWING_ANIMATION length and the ATTACK_SPEED modifier.
+attackDuration = 1.149999976158142
+# Charge damage factor: bonus damage = floor(relativeSpeed * this).
+damageMultiplier = 1.2000000476837158
+# Charge wind-up in seconds. No hit check happens at all before this elapses.
+delay = 0.4000000059604645
+# Length of the dismount window in seconds, measured after the wind-up.
+dismountTime = 2.5
+# Attacker speed required to dismount, in blocks/second.
+dismountThreshold = 9.0
+# Length of the knockback window in seconds.
+knockbackTime = 5.5
+# Attacker speed required for knockback, in blocks/second. Vanilla uses 5.1 for all seven materials.
+knockbackThreshold = 5.099999904632568
+# Length of the damage window in seconds.
+damageTime = 8.75
+# Relative speed required to deal damage, in blocks/second. Vanilla uses 4.6 for all seven materials.
+damageThreshold = 4.599999904632568
+# Override the ATTACK_DAMAGE bonus. -1 keeps the ToolMaterial value.
+attackDamageOverride = -1.0

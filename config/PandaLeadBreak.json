@@ -1,0 +1,10 @@
+{
+  "leadLength": 25.0,
+  "rocketsKeepLeads": true,
+  "leashVillagers": true,
+  "leashAnimals": true,
+  "leashHostile": false,
+  "leashBosses": false,
+  "maxMobWidth": 1.5,
+  "blockedMobs": []
+}

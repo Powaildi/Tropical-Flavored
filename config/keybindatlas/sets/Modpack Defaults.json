@@ -1,0 +1,649 @@
+{
+  "name": "Modpack Defaults",
+  "bindings": {
+    "dsurround.text.keybind.diagnosticHud": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "dsurround.text.keybind.individualSoundConfig": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "dsurround.text.keybind.lightLevelHud": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "dsurround.text.keybind.modConfigurationMenu": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "inventorymanagement.keybind.hotbar_swap.modifier": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "inventorymanagement.keybind.hotbar_swap.reset": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "inventorymanagement.keybind.peek_locked_slots": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "inventorymanagement.keybind.position_edit.container": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "inventorymanagement.keybind.position_edit.player": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.advancements": {
+      "key": "key.keyboard.l",
+      "modifier": "NONE"
+    },
+    "key.attack": {
+      "key": "key.mouse.left",
+      "modifier": "NONE"
+    },
+    "key.back": {
+      "key": "key.keyboard.s",
+      "modifier": "NONE"
+    },
+    "key.carry.desc": {
+      "key": "key.keyboard.left.shift",
+      "modifier": "NONE"
+    },
+    "key.chat": {
+      "key": "key.keyboard.t",
+      "modifier": "NONE"
+    },
+    "key.cleansleep.open_config": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.clutternomore.change_block_shape": {
+      "key": "key.keyboard.left.alt",
+      "modifier": "NONE"
+    },
+    "key.command": {
+      "key": "key.keyboard.slash",
+      "modifier": "NONE"
+    },
+    "key.copy_loot_table": {
+      "key": "key.keyboard.o",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.balance": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.clear": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.compress_all": {
+      "key": "key.keyboard.k",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.compress_one": {
+      "key": "key.keyboard.k",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.compress_stack": {
+      "key": "key.keyboard.k",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.decompress_all": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.decompress_one": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.decompress_stack": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.force_clear": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.refill_last": {
+      "key": "key.keyboard.tab",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.refill_last_stack": {
+      "key": "key.keyboard.tab",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.rotate": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.rotate_counter_clockwise": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.spread": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.craftingtweaks.transfer_stack": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.debug.clearChat": {
+      "key": "key.keyboard.d",
+      "modifier": "NONE"
+    },
+    "key.debug.copyLocation": {
+      "key": "key.keyboard.c",
+      "modifier": "NONE"
+    },
+    "key.debug.copyRecreateCommand": {
+      "key": "key.keyboard.i",
+      "modifier": "NONE"
+    },
+    "key.debug.crash": {
+      "key": "key.keyboard.c",
+      "modifier": "NONE"
+    },
+    "key.debug.debugOptions": {
+      "key": "key.keyboard.f6",
+      "modifier": "NONE"
+    },
+    "key.debug.dumpDynamicTextures": {
+      "key": "key.keyboard.s",
+      "modifier": "NONE"
+    },
+    "key.debug.dumpVersion": {
+      "key": "key.keyboard.v",
+      "modifier": "NONE"
+    },
+    "key.debug.focusPause": {
+      "key": "key.keyboard.p",
+      "modifier": "NONE"
+    },
+    "key.debug.fpsCharts": {
+      "key": "key.keyboard.2",
+      "modifier": "NONE"
+    },
+    "key.debug.improvedTransparency": {
+      "key": "key.keyboard.x",
+      "modifier": "NONE"
+    },
+    "key.debug.lightmapTexture": {
+      "key": "key.keyboard.4",
+      "modifier": "NONE"
+    },
+    "key.debug.modifier": {
+      "key": "key.keyboard.f3",
+      "modifier": "NONE"
+    },
+    "key.debug.networkCharts": {
+      "key": "key.keyboard.3",
+      "modifier": "NONE"
+    },
+    "key.debug.overlay": {
+      "key": "key.keyboard.f3",
+      "modifier": "NONE"
+    },
+    "key.debug.profiling": {
+      "key": "key.keyboard.l",
+      "modifier": "NONE"
+    },
+    "key.debug.profilingChart": {
+      "key": "key.keyboard.1",
+      "modifier": "NONE"
+    },
+    "key.debug.reloadChunk": {
+      "key": "key.keyboard.a",
+      "modifier": "NONE"
+    },
+    "key.debug.reloadResourcePacks": {
+      "key": "key.keyboard.t",
+      "modifier": "NONE"
+    },
+    "key.debug.showAdvancedTooltips": {
+      "key": "key.keyboard.h",
+      "modifier": "NONE"
+    },
+    "key.debug.showChunkBorders": {
+      "key": "key.keyboard.g",
+      "modifier": "NONE"
+    },
+    "key.debug.showHitboxes": {
+      "key": "key.keyboard.b",
+      "modifier": "NONE"
+    },
+    "key.debug.spectate": {
+      "key": "key.keyboard.n",
+      "modifier": "NONE"
+    },
+    "key.debug.switchGameMode": {
+      "key": "key.keyboard.f4",
+      "modifier": "NONE"
+    },
+    "key.drop": {
+      "key": "key.keyboard.q",
+      "modifier": "NONE"
+    },
+    "key.easy_mob_spawn_control.openspawncrontrolscreen": {
+      "key": "key.keyboard.semicolon",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.continuous_twirl_l": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.continuous_twirl_l_two": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.continuous_twirl_r": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.continuous_twirl_r_two": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.open_settings": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.toggle": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.twirl_random": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.twirl_random_two": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.entityculling.toggle": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.entityculling.toggleBoxes": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.fieldguide.open": {
+      "key": "key.keyboard.comma",
+      "modifier": "NONE"
+    },
+    "key.fieldguide.scan": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.forward": {
+      "key": "key.keyboard.w",
+      "modifier": "NONE"
+    },
+    "key.friends": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.fullscreen": {
+      "key": "key.keyboard.f11",
+      "modifier": "NONE"
+    },
+    "key.hearthandharvest.poop": {
+      "key": "key.keyboard.p",
+      "modifier": "NONE"
+    },
+    "key.hotbar.1": {
+      "key": "key.keyboard.1",
+      "modifier": "NONE"
+    },
+    "key.hotbar.2": {
+      "key": "key.keyboard.2",
+      "modifier": "NONE"
+    },
+    "key.hotbar.3": {
+      "key": "key.keyboard.3",
+      "modifier": "NONE"
+    },
+    "key.hotbar.4": {
+      "key": "key.keyboard.4",
+      "modifier": "NONE"
+    },
+    "key.hotbar.5": {
+      "key": "key.keyboard.5",
+      "modifier": "NONE"
+    },
+    "key.hotbar.6": {
+      "key": "key.keyboard.6",
+      "modifier": "NONE"
+    },
+    "key.hotbar.7": {
+      "key": "key.keyboard.7",
+      "modifier": "NONE"
+    },
+    "key.hotbar.8": {
+      "key": "key.keyboard.8",
+      "modifier": "NONE"
+    },
+    "key.hotbar.9": {
+      "key": "key.keyboard.9",
+      "modifier": "NONE"
+    },
+    "key.inventory": {
+      "key": "key.keyboard.e",
+      "modifier": "NONE"
+    },
+    "key.itemswapper.itemswitcher": {
+      "key": "key.keyboard.r",
+      "modifier": "NONE"
+    },
+    "key.itemswapper.openInventory": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.itemswapper.restock": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.itemswapper.storeaway": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.jump": {
+      "key": "key.keyboard.space",
+      "modifier": "NONE"
+    },
+    "key.keybindatlas.cycle_controller_sets": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.keybindatlas.cycle_sets": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.keybindatlas.open_controller": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.keybindatlas.open_keyboard": {
+      "key": "key.keyboard.right.bracket",
+      "modifier": "NONE"
+    },
+    "key.kinetic.dash": {
+      "key": "key.keyboard.left.control",
+      "modifier": "NONE"
+    },
+    "key.kinetic.wall_jump": {
+      "key": "key.keyboard.left.shift",
+      "modifier": "NONE"
+    },
+    "key.left": {
+      "key": "key.keyboard.a",
+      "modifier": "NONE"
+    },
+    "key.lilt.toggle_overlay": {
+      "key": "key.keyboard.f7",
+      "modifier": "NONE"
+    },
+    "key.loadToolbarActivator": {
+      "key": "key.keyboard.x",
+      "modifier": "NONE"
+    },
+    "key.modernui.openCenter": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.modernui.zoom": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.modmenu.open_menu": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.pickItem": {
+      "key": "key.mouse.middle",
+      "modifier": "NONE"
+    },
+    "key.playerlist": {
+      "key": "key.keyboard.tab",
+      "modifier": "NONE"
+    },
+    "key.preview_loot_table": {
+      "key": "key.keyboard.insert",
+      "modifier": "NONE"
+    },
+    "key.punchy.inspect": {
+      "key": "key.keyboard.i",
+      "modifier": "NONE"
+    },
+    "key.punchy.open_main_menu": {
+      "key": "key.keyboard.f8",
+      "modifier": "NONE"
+    },
+    "key.punchy.triggerable.hyperpunchy_map_look": {
+      "key": "key.keyboard.g",
+      "modifier": "NONE"
+    },
+    "key.punchy.triggerable.punchy_sword_inspect_old": {
+      "key": "key.keyboard.u",
+      "modifier": "NONE"
+    },
+    "key.punchy.triggerable.punchy_sword_inspect_rework": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.camera_editor": {
+      "key": "key.keyboard.f7",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.camera_toggle_v": {
+      "key": "key.keyboard.v",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.emote.cool_emote": {
+      "key": "key.keyboard.k",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.emote.hello": {
+      "key": "key.keyboard.h",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.emote.hello_b": {
+      "key": "key.keyboard.j",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.emote.shuuba_dance": {
+      "key": "key.keyboard.y",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.emote_menu": {
+      "key": "key.keyboard.z",
+      "modifier": "NONE"
+    },
+    "key.punchy_moves.free_camera": {
+      "key": "key.keyboard.b",
+      "modifier": "NONE"
+    },
+    "key.quickActions": {
+      "key": "key.keyboard.g",
+      "modifier": "NONE"
+    },
+    "key.right": {
+      "key": "key.keyboard.d",
+      "modifier": "NONE"
+    },
+    "key.saveToolbarActivator": {
+      "key": "key.keyboard.c",
+      "modifier": "NONE"
+    },
+    "key.screenshot": {
+      "key": "key.keyboard.f2",
+      "modifier": "NONE"
+    },
+    "key.smoothCamera": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.sneak": {
+      "key": "key.keyboard.left.shift",
+      "modifier": "NONE"
+    },
+    "key.socialInteractions": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.spectatorHotbar": {
+      "key": "key.mouse.middle",
+      "modifier": "NONE"
+    },
+    "key.spectatorOutlines": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.sprint": {
+      "key": "key.keyboard.left.control",
+      "modifier": "NONE"
+    },
+    "key.swapOffhand": {
+      "key": "key.keyboard.f",
+      "modifier": "NONE"
+    },
+    "key.toggleGui": {
+      "key": "key.keyboard.f1",
+      "modifier": "NONE"
+    },
+    "key.togglePerspective": {
+      "key": "key.keyboard.f5",
+      "modifier": "NONE"
+    },
+    "key.toggleSpectatorShaderEffects": {
+      "key": "key.keyboard.f4",
+      "modifier": "NONE"
+    },
+    "key.trashslot.delete": {
+      "key": "key.keyboard.delete",
+      "modifier": "NONE"
+    },
+    "key.trashslot.delete_all": {
+      "key": "key.keyboard.delete",
+      "modifier": "NONE"
+    },
+    "key.trashslot.toggle": {
+      "key": "key.keyboard.t",
+      "modifier": "NONE"
+    },
+    "key.trashslot.toggle_lock": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.use": {
+      "key": "key.mouse.right",
+      "modifier": "NONE"
+    },
+    "key.veinminer_client.config": {
+      "key": "key.keyboard.o",
+      "modifier": "NONE"
+    },
+    "key.veinminer_client.hold": {
+      "key": "key.keyboard.grave.accent",
+      "modifier": "NONE"
+    },
+    "key.veinminer_client.toggle": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.vitrail.open_settings": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.vitrail.reload_pack": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.vitrail.toggle_shaders": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.yo_hooks.climb": {
+      "key": "key.keyboard.w",
+      "modifier": "NONE"
+    },
+    "key.yo_hooks.climb_down": {
+      "key": "key.keyboard.s",
+      "modifier": "NONE"
+    },
+    "key.yo_hooks.jump": {
+      "key": "key.keyboard.space",
+      "modifier": "NONE"
+    },
+    "key.yo_hooks.prevent_use": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "lambdynlights.key.toggle_fps_dynamic_lighting": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.dimension_down": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.dimension_up": {
+      "key": "key.keyboard.d",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.eject_map": {
+      "key": "key.keyboard.q",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.follow_player": {
+      "key": "key.keyboard.f",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.open_world_map": {
+      "key": "key.keyboard.m",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.scale_down": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.scale_up": {
+      "key": "key.keyboard.s",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.toggle_grid": {
+      "key": "key.keyboard.g",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.toggle_help": {
+      "key": "key.keyboard.h",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.toggle_minimap": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "mapstitch.key.toggle_pin_mode": {
+      "key": "key.keyboard.p",
+      "modifier": "NONE"
+    },
+    "text.simpleautofishing.settings.gui": {
+      "key": "key.keyboard.keypad.5",
+      "modifier": "NONE"
+    },
+    "zoomify.key.zoom": {
+      "key": "key.keyboard.c",
+      "modifier": "NONE"
+    },
+    "zoomify.key.zoom.secondary": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    }
+  }
+}

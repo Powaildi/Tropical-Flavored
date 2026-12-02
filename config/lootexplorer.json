@@ -1,0 +1,9 @@
+{
+  "containerLootTablePaths": [
+    "chests/",
+    "loot/"
+  ],
+  "brushableLootTablePaths": [
+    "archaeology/"
+  ]
+}

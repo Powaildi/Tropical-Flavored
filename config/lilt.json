@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 3,
+  "activeProfile": "medium",
+  "overlayEnabled": false,
+  "adaptiveEnabled": true,
+  "particleOptimizationEnabled": true,
+  "particleBudget": 1500,
+  "particleDistanceCullSq": 1024.0,
+  "animationLodEnabled": true,
+  "textureCullingEnabled": true,
+  "tickBurstProtectionEnabled": true,
+  "gcGuardEnabled": true,
+  "monitorWindowSize": 600,
+  "diagnosticsEnabled": true,
+  "adaptiveHysteresisLow": 0.85,
+  "adaptiveHysteresisHigh": 0.95,
+  "adaptiveCooldownTicks": 100,
+  "soundLimit": 8,
+  "shadowDistance": 24,
+  "beaconCulling": true
+}
