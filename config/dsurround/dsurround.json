@@ -40,18 +40,18 @@
     "enableOcclusionProcessing": false,
     // Apply enhanced sound processing to players' voices from Simple Voice Chat
     // Default: true
-    "enableVoiceChatProcessing": true,
+    "enableVoiceChatProcessing": false,
     // Check whether reflections reach the player only from each reverb ray's last reflection, instead of from every reflection. Cheaper; may sound different
     // Default: false
     "simplifiedSharedAirspace": false,
     // The number of rays to project around a sound location to calculate reverb effect
     // Range: 16 - 64, default: 32
     // Changes take effect after restarting Minecraft
-    "reverbRays": 32,
+    "reverbRays": 16,
     // The number of reflections the ray calculation will perform before ending a ray calculation
     // Range: 2 - 8, default: 4
     // Changes take effect after restarting Minecraft
-    "reverbBounces": 4,
+    "reverbBounces": 2,
     // Total distance a reverb ray will traverse before ending calculation
     // Range: 64 - 256, default: 128
     // Changes take effect after restarting Minecraft
@@ -85,10 +85,10 @@
   "scaryContent": {
     // Enables content that is considered scary: sounds marked as scary, and lightning
     // Default: true
-    "allowScaryContent": false,
+    "allowScaryContent": true,
     // Enable/disable lightning: branching bolts in place of vanilla's, flashes in the sky during thunderstorms, and their thunder. Off while scary content is off
     // Default: true
-    "enableLightning": false
+    "enableLightning": true
   },
   // Configuration options for block effects
   "blockEffects": {
@@ -187,7 +187,7 @@
     "enableDeathPuffs": false,
     // Enable/disable numbers popping off mobs and players when their health changes: red for damage, green for healing
     // Default: true
-    "enableDamagePopoffs": false,
+    "enableDamagePopoffs": true,
     // Enable/disable a comic book word over a heavy blow's number
     // Default: true
     "showCritWords": false,
@@ -349,13 +349,13 @@
     "enableFogEffects": false,
     // Enable/disable morning fog effect
     // Default: true
-    "enableMorningFog": true,
+    "enableMorningFog": false,
     // Enable/disable biome fog effect
     // Default: true
-    "enableBiomeFog": true,
+    "enableBiomeFog": false,
     // Enable/disable weather fog effect
     // Default: true
-    "enableWeatherFog": true
+    "enableWeatherFog": false
   },
   // Configuration options for auroras
   "auroraOptions": {

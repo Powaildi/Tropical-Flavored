@@ -1,0 +1,15 @@
+{
+  "smooth_body_turning": true,
+  "idle_yaw_follows_body": true,
+  "mob_pitch_lerp": true,
+  "snap_entity_position": true,
+  "falling_block_landing": true,
+  "wither_yaw_fix": true,
+  "wither_model_fix": true,
+  "ghast_mouth_fireball": true,
+  "ghast_swell": "vanilla",
+  "zero_tick_entity_sync": true,
+  "server_lag_fallback": true,
+  "catch_up_frame_time_after_tick": true,
+  "debug_server_hitboxes": false
+}

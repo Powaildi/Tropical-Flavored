@@ -9,6 +9,3 @@ minecraft:diamond
 minecraft:turtle_scute
 minecraft:netherite
 minecraft:armadillo_scute
-create:copper
-create:cardboard
-create:netherite

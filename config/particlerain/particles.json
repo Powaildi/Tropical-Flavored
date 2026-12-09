@@ -16,7 +16,9 @@
   "heavy_rain": {
     "density": 0.8
   },
-  "dust": {},
+  "dust": {
+    "density": 0.63000005
+  },
   "dust_haze": {},
   "fog": {}
 }

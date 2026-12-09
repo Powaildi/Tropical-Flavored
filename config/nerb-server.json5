@@ -10,7 +10,7 @@
    * 
    * Values: DISABLED, DISCOVERED
    */
-  recipeBookMode: "DISCOVERED",
+  recipeBookMode: "DISABLED",
   /*
    * Recipes that bypass NERB: they unlock through normal gameplay, and their unlock progress is always saved.
    * In both DISABLED and DISCOVERED, players must unlock these recipes normally before they appear in the book.

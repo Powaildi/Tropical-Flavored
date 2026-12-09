@@ -1,20 +1,8 @@
 {
   "name": "Current",
   "bindings": {
-    "crafting_on_a_stick.key.open_curios": {
-      "key": "key.keyboard.v",
-      "modifier": "NONE"
-    },
-    "create.keyinfo.rotate_menu": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "create.keyinfo.toolbelt": {
-      "key": "key.keyboard.left.alt",
-      "modifier": "NONE"
-    },
-    "create.keyinfo.toolmenu": {
-      "key": "key.keyboard.left.alt",
+    "chloride.zoom": {
+      "key": "key.keyboard.c",
       "modifier": "NONE"
     },
     "dsurround.text.keybind.diagnosticHud": {
@@ -251,42 +239,6 @@
     },
     "key.drop": {
       "key": "key.keyboard.q",
-      "modifier": "NONE"
-    },
-    "key.easy_mob_spawn_control.openspawncrontrolscreen": {
-      "key": "key.keyboard.semicolon",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.continuous_twirl_l": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.continuous_twirl_l_two": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.continuous_twirl_r": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.continuous_twirl_r_two": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.open_settings": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.toggle": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.twirl_random": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.twirl_random_two": {
-      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.entityculling.toggle": {
@@ -553,20 +505,12 @@
       "key": "key.keyboard.right.bracket",
       "modifier": "NONE"
     },
-    "key.kinetic.dash": {
-      "key": "key.keyboard.left.control",
-      "modifier": "NONE"
-    },
-    "key.kinetic.wall_jump": {
-      "key": "key.keyboard.left.shift",
-      "modifier": "NONE"
-    },
     "key.left": {
       "key": "key.keyboard.a",
       "modifier": "NONE"
     },
-    "key.lilt.toggle_overlay": {
-      "key": "key.keyboard.f7",
+    "key.liteminer.veinmine": {
+      "key": "key.keyboard.grave.accent",
       "modifier": "NONE"
     },
     "key.loadToolbarActivator": {
@@ -593,10 +537,6 @@
       "key": "key.keyboard.tab",
       "modifier": "NONE"
     },
-    "key.ponder.ponder": {
-      "key": "key.keyboard.w",
-      "modifier": "NONE"
-    },
     "key.preview_loot_table": {
       "key": "key.keyboard.insert",
       "modifier": "NONE"
@@ -606,7 +546,7 @@
       "modifier": "NONE"
     },
     "key.punchy.open_main_menu": {
-      "key": "key.keyboard.f8",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy.triggerable.hyperpunchy_map_look": {
@@ -634,7 +574,7 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.hello": {
-      "key": "key.keyboard.h",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.hello_b": {
@@ -650,7 +590,7 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.free_camera": {
-      "key": "key.keyboard.b",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.quickActions": {
@@ -697,6 +637,14 @@
       "key": "key.keyboard.left.control",
       "modifier": "NONE"
     },
+    "key.stacksizetweaks.pick_up_amount": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.stacksizetweaks.pick_up_percentage": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
     "key.swapOffhand": {
       "key": "key.keyboard.f",
       "modifier": "NONE"
@@ -733,16 +681,12 @@
       "key": "key.mouse.right",
       "modifier": "NONE"
     },
-    "key.veinminer_client.config": {
-      "key": "key.keyboard.o",
+    "key.vitals.hud": {
+      "key": "key.keyboard.f8",
       "modifier": "NONE"
     },
-    "key.veinminer_client.hold": {
-      "key": "key.keyboard.grave.accent",
-      "modifier": "NONE"
-    },
-    "key.veinminer_client.toggle": {
-      "key": "key.keyboard.unknown",
+    "key.vitals.screen": {
+      "key": "key.keyboard.f9",
       "modifier": "NONE"
     },
     "key.vitrail.open_settings": {
@@ -771,6 +715,10 @@
     },
     "key.yo_hooks.prevent_use": {
       "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "keybinds.combat_roll.roll": {
+      "key": "key.keyboard.r",
       "modifier": "NONE"
     },
     "lambdynlights.key.toggle_fps_dynamic_lighting": {
@@ -822,7 +770,7 @@
       "modifier": "NONE"
     },
     "text.simpleautofishing.settings.gui": {
-      "key": "key.keyboard.keypad.5",
+      "key": "key.keyboard.keypad.4",
       "modifier": "NONE"
     },
     "zoomify.key.zoom": {

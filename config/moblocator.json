@@ -5,7 +5,10 @@
   "hostileMobColor": 16711680,
   "passiveMobColor": 16777215,
   "invisibleMobColor": 8421504,
-  "blacklistedMobs": [],
+  "blacklistedMobs": [
+    "Armor Stand",
+    "盔甲架"
+  ],
   "perMobColors": {
     "Allay": 2667496,
     "Armadillo": 8538184,

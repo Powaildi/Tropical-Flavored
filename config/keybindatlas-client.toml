@@ -35,7 +35,7 @@
 	selectedControllerSet = ""
 	alternatingLineColorsEnabled = true
 	editHelpVisible = true
-	fKeysEnabled = false
+	fKeysEnabled = true
 	allKeysEnabled = true
 	controllerLayout = "PLAYSTATION"
 	keyboardLayout = "US_QWERTY"

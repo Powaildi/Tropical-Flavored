@@ -3,7 +3,7 @@ version = 2
 
 [bow]
 enablePerfectShot = true
-perfectShotAdditionalDamage = 2
+perfectShotAdditionalDamage = 5
 perfectShotTimeframe = 3
 enableBackstep = true
 backstepTimeframe = 5
@@ -24,7 +24,7 @@ fixedArrowDamage = true
 fixedArrowDamageAmount = 10
 modifyFireworkDamage = true
 baseFireworkDamage = 12
-damagePerFireworkStar = 3
+damagePerFireworkStar = 6
 modifyLoadSpeed = true
 loadTime = 2.0
 rejectMultishot = true
@@ -36,7 +36,7 @@ chargeBar = true
 [sword]
 enableCriticalCounter = true
 criticalCounterTimeframe = 10
-disableVanillaCrits = true
+disableVanillaCrits = false
 improvedSweepingEdge = true
 sweepingEdgeAdditionalDamagePerMob = 1.0
 maxMobAmountUsedForDamageIncrease = 10

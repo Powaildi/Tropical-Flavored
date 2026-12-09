@@ -1,0 +1,65 @@
+{
+  "favorites": [],
+  "lookup_history": [
+    "item:farmersdelight:glow_berry_custard",
+    "item:hearthandharvest:glow_berry_jam",
+    "item:hearthandharvest:glow_berry_wine",
+    "item:rearm:netherite_bow",
+    "item:minecraft:bow",
+    "item:minecraft:mace{\"minecraft:enchantments\":{\"minecraft:density\":50}}",
+    "item:hearthandharvest:pitchfork",
+    {
+      "type": "item",
+      "id": "tooltrims:tracks_template",
+      "amount": 2
+    },
+    "item:minecraft:diamond",
+    "item:minecraft:shulker_shell",
+    "item:ice_caves:ice_door",
+    "item:waystones:redstone_warp_stone",
+    "item:waystones:mud_bricks_waystone",
+    "item:farmersdelight:smoked_ham",
+    {
+      "type": "item",
+      "id": "minecraft:arrow",
+      "amount": 512
+    },
+    {
+      "type": "fluid",
+      "id": "hearthandharvest:blueberry_juice",
+      "amount": 20250
+    },
+    "item:hearthandharvest:blueberry_juice",
+    "item:waystones:twinbound_feather",
+    "item:minecraft:egg",
+    "item:chalk:chalk",
+    "item:minecraft:calcite",
+    "item:minecraft:bundle{\"minecraft:bundle_contents\":[{id:\"minecraft:pumpkin_seeds\"},{id:\"farmersdelight:cabbage_seeds\"},{count:4,id:\"minecraft:spruce_log\"},{count:2,id:\"farmersdelight:rice\"},{count:3,id:\"minecraft:bread\"},{count:4,id:\"minecraft:iron_nugget\"},{count:6,id:\"minecraft:potato\"}]}",
+    "item:minecraft:diamond_block",
+    "item:thecopperierage:cupric_lantern",
+    "item:farmersdelight:cutting_board",
+    "item:hearthandharvest:fertilizer_bag",
+    "item:hearthandharvest:flour",
+    "item:hearthandharvest:trough",
+    "item:farmersdelight:straw_bed",
+    "item:farmersdelight:straw_bale",
+    "item:farmersdelight:wooden_basket",
+    "item:hearthandharvest:netherite_cleaver",
+    [
+      "item:hearthandharvest:flint_cleaver",
+      "item:hearthandharvest:iron_cleaver",
+      "item:hearthandharvest:diamond_cleaver"
+    ],
+    "item:farmersdelight:netherite_knife",
+    "item:farmersdelight:onion",
+    "item:farmersdelight:wild_onions"
+  ],
+  "craft_history": [],
+  "recipe_defaults": {
+    "added": [],
+    "tags": {},
+    "resolutions": {},
+    "disabled": []
+  },
+  "hidden_stacks": []
+}

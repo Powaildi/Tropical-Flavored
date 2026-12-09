@@ -11,12 +11,12 @@
 	backgroundColor = ["#99000000"]
 	#Add Gaussian blur effect to GUI background when opened.
 	#Disable this if you run into a problem or are on low-end PCs
-	blurEffect = true
+	blurEffect = false
 	#Whether to add blur effect to GUI screens that have a background and do not originate from Modern UI.
 	additionalBlurEffect = false
 	#Whether to replace Vanilla 3-pass box blur with Modern UI Gaussian blur.
 	#This gives you better quality and performance, recommend setting this to true.
-	overrideVanillaBlur = true
+	overrideVanillaBlur = false
 	#The kernel radius for gaussian convolution blur effect, 0 = disable.
 	#samples per pixel = ((radius * 2) + 1) * 2, sigma = radius / 2.
 	# Default: 7
@@ -190,7 +190,7 @@
 #Font Config
 [font]
 	#The first font family to use. See fallbackFontFamilyList
-	firstFontFamily = "Inter Frozen Medium"
+	firstFontFamily = "Minecraft Next Font"
 	#A set of fallback font families to determine the typeface to use.
 	#The order is first > fallbacks. TrueType & OpenType are supported.
 	#Each element can be one of the following two cases:
