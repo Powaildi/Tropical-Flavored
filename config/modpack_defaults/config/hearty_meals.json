@@ -1,5 +1,5 @@
 {
-  "allowEatingWhenFull": false,
+  "allowEatingWhenFull": true,
   "campfireHealing": true,
   "disableSprinting": false,
   "fasterFluidConsumption": true,

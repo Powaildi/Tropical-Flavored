@@ -3,7 +3,7 @@ version = 2
 
 [bow]
 enablePerfectShot = true
-perfectShotAdditionalDamage = 5
+perfectShotAdditionalDamage = 2
 perfectShotTimeframe = 3
 enableBackstep = true
 backstepTimeframe = 5
@@ -24,7 +24,7 @@ fixedArrowDamage = true
 fixedArrowDamageAmount = 10
 modifyFireworkDamage = true
 baseFireworkDamage = 12
-damagePerFireworkStar = 6
+damagePerFireworkStar = 3
 modifyLoadSpeed = true
 loadTime = 2.0
 rejectMultishot = true
@@ -36,7 +36,7 @@ chargeBar = true
 [sword]
 enableCriticalCounter = true
 criticalCounterTimeframe = 10
-disableVanillaCrits = false
+disableVanillaCrits = true
 improvedSweepingEdge = true
 sweepingEdgeAdditionalDamagePerMob = 1.0
 maxMobAmountUsedForDamageIncrease = 10
@@ -86,23 +86,23 @@ leggingsArmorPercent = 30
 bootsArmorPercent = 15
 bodyArmorPercent = 80
 totalArmorOverrides = [
-    [ "minecraft:turtle_scute", 24 ],
-    [ "minecraft:chainmail", 24 ],
-    [ "minecraft:iron", 24 ],
-    [ "minecraft:netherite", 40 ],
-    [ "enderscape:shadoline", 24 ],
-    [ "minecraft:diamond", 32 ],
     [ "minecraft:armadillo_scute", 40 ],
-    [ "minecraft:copper", 16 ],
+    [ "minecraft:diamond", 32 ],
+    [ "enderscape:shadoline", 24 ],
+    [ "minecraft:netherite", 40 ],
+    [ "minecraft:iron", 24 ],
+    [ "minecraft:chainmail", 24 ],
+    [ "minecraft:turtle_scute", 24 ],
+    [ "minecraft:gold", 16 ],
     [ "minecraft:leather", 8 ],
-    [ "minecraft:gold", 16 ]
+    [ "minecraft:copper", 16 ]
 ]
 enchantmentBasedToughness = true
 toughnessPerEnchantment = [
-    [ "magic_protection", 0.8 ],
-    [ "fire_protection", 0.1 ],
-    [ "projectile_protection", 0.3 ],
     [ "blast_protection", 0.8 ],
+    [ "projectile_protection", 0.3 ],
+    [ "fire_protection", 0.1 ],
+    [ "magic_protection", 0.8 ],
     [ "protection", 0.3 ]
 ]
 defenseBasedKnockbackResist = true

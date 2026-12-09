@@ -1,8 +1,20 @@
 {
   "name": "Current",
   "bindings": {
-    "chloride.zoom": {
-      "key": "key.keyboard.c",
+    "crafting_on_a_stick.key.open_curios": {
+      "key": "key.keyboard.v",
+      "modifier": "NONE"
+    },
+    "create.keyinfo.rotate_menu": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "create.keyinfo.toolbelt": {
+      "key": "key.keyboard.left.alt",
+      "modifier": "NONE"
+    },
+    "create.keyinfo.toolmenu": {
+      "key": "key.keyboard.left.alt",
       "modifier": "NONE"
     },
     "dsurround.text.keybind.diagnosticHud": {
@@ -239,6 +251,42 @@
     },
     "key.drop": {
       "key": "key.keyboard.q",
+      "modifier": "NONE"
+    },
+    "key.easy_mob_spawn_control.openspawncrontrolscreen": {
+      "key": "key.keyboard.semicolon",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.continuous_twirl_l": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.continuous_twirl_l_two": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.continuous_twirl_r": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.continuous_twirl_r_two": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.open_settings": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.toggle": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.twirl_random": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.elytratrails.twirl_random_two": {
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.entityculling.toggle": {
@@ -505,8 +553,20 @@
       "key": "key.keyboard.right.bracket",
       "modifier": "NONE"
     },
+    "key.kinetic.dash": {
+      "key": "key.keyboard.left.control",
+      "modifier": "NONE"
+    },
+    "key.kinetic.wall_jump": {
+      "key": "key.keyboard.left.shift",
+      "modifier": "NONE"
+    },
     "key.left": {
       "key": "key.keyboard.a",
+      "modifier": "NONE"
+    },
+    "key.lilt.toggle_overlay": {
+      "key": "key.keyboard.f7",
       "modifier": "NONE"
     },
     "key.liteminer.veinmine": {
@@ -535,6 +595,10 @@
     },
     "key.playerlist": {
       "key": "key.keyboard.tab",
+      "modifier": "NONE"
+    },
+    "key.ponder.ponder": {
+      "key": "key.keyboard.w",
       "modifier": "NONE"
     },
     "key.preview_loot_table": {
@@ -603,6 +667,38 @@
     },
     "key.right": {
       "key": "key.keyboard.d",
+      "modifier": "NONE"
+    },
+    "key.rrv.bookmark": {
+      "key": "key.keyboard.a",
+      "modifier": "NONE"
+    },
+    "key.rrv.cheatmode": {
+      "key": "key.keyboard.left.alt",
+      "modifier": "NONE"
+    },
+    "key.rrv.go_back": {
+      "key": "key.mouse.4",
+      "modifier": "NONE"
+    },
+    "key.rrv.go_forward": {
+      "key": "key.mouse.5",
+      "modifier": "NONE"
+    },
+    "key.rrv.quickcraft": {
+      "key": "key.keyboard.left.control",
+      "modifier": "NONE"
+    },
+    "key.rrv.recipe": {
+      "key": "key.keyboard.r",
+      "modifier": "NONE"
+    },
+    "key.rrv.toggle_overlay": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.rrv.usage": {
+      "key": "key.keyboard.u",
       "modifier": "NONE"
     },
     "key.saveToolbarActivator": {
@@ -681,12 +777,16 @@
       "key": "key.mouse.right",
       "modifier": "NONE"
     },
-    "key.vitals.hud": {
-      "key": "key.keyboard.f8",
+    "key.veinminer_client.config": {
+      "key": "key.keyboard.o",
       "modifier": "NONE"
     },
-    "key.vitals.screen": {
-      "key": "key.keyboard.f9",
+    "key.veinminer_client.hold": {
+      "key": "key.keyboard.grave.accent",
+      "modifier": "NONE"
+    },
+    "key.veinminer_client.toggle": {
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.vitrail.open_settings": {

@@ -1,263 +1,40 @@
 # LambDynamicLights configuration.
 # The dynamic lights mode
 mode = "fancy"
+
 # The chunk rebuild scheduler mode (immediate, culling).
 chunk_rebuild_scheduler = "culling"
 
-# Light sources settings.
-[light_sources]
-	# Enables water-sensitive light sources check. This means that water-sensitive items will not light up when submerged in water.
-	water_sensitive_check = true
-	# Enables dynamic lighting of beacon or end gateway beams.
-	beam = true
-	# Enables dynamic lighting of firefly particles from Firefly Bushes.
-	firefly = true
-	# Enables dynamic lighting for entities that have the Glowing effect.
-	glowing_effect = true
-	# Enable entities light source.
-	entities = true
-	# Enable first-person player light source.
-	self = true
-	# TNT lighting mode. May be off, simple or fancy.
-	tnt = "off"
-	# Enables dynamic lighting of the Warden's sonic boom attack particles.
-	sonic_boom = true
-	# Creeper lighting mode. May be off, simple or fancy.
-	creeper = "simple"
-	# Enables dynamic lighting of Guardian's lasers. This also can be toggled off by disabling Guardian dynamic lighting.
-	guardian_laser = true
-
-			[light_sources.settings.entities.minecraft]
-				zombie_horse = true
-				pale_oak_boat = true
-				axolotl = true
-				zoglin = true
-				egg = true
-				spawner_minecart = true
-				allay = true
-				jungle_chest_boat = true
-				llama = true
-				mule = true
-				bat = true
-				husk = true
-				camel = true
-				experience_bottle = true
-				rabbit = true
-				firework_rocket = true
-				silverfish = true
-				giant = true
-				happy_ghast = true
-				drowned = true
-				creaking = true
-				item = true
-				oak_chest_boat = true
-				goat = true
-				vindicator = true
-				horse = true
-				birch_boat = true
-				minecart = true
-				spectral_arrow = true
-				mooshroom = true
-				oak_boat = true
-				llama_spit = true
-				glow_item_frame = false
-				tnt = true
-				snowball = true
-				parrot = true
-				creeper = true
-				lightning_bolt = true
-				tadpole = true
-				ravager = true
-				evoker_fangs = true
-				tropical_fish = true
-				chest_minecart = true
-				slime = true
-				parched = true
-				pillager = true
-				dark_oak_chest_boat = true
-				area_effect_cloud = true
-				cushion = true
-				blaze = true
-				piglin = true
-				end_crystal = true
-				endermite = true
-				zombie = true
-				ender_pearl = true
-				item_display = true
-				breeze_wind_charge = true
-				guardian = true
-				fireball = true
-				illusioner = true
-				wither_skull = true
-				eye_of_ender = true
-				wolf = true
-				zombie_nautilus = true
-				zombie_villager = true
-				tnt_minecart = true
-				block_display = true
-				elder_guardian = true
-				cherry_chest_boat = true
-				acacia_chest_boat = true
-				small_fireball = true
-				strider = true
-				cave_spider = true
-				cod = true
-				witch = true
-				snow_golem = true
-				spider = true
-				command_block_minecart = true
-				panda = true
-				bee = true
-				arrow = true
-				mannequin = true
-				lingering_potion = true
-				cow = true
-				birch_chest_boat = true
-				magma_cube = true
-				pig = true
-				skeleton = true
-				spruce_boat = true
-				frog = true
-				hoglin = true
-				armadillo = true
-				splash_potion = true
-				armor_stand = true
-				experience_orb = true
-				poplar_chest_boat = true
-				dolphin = true
-				stray = true
-				jungle_boat = true
-				turtle = true
-				shulker = true
-				wither_skeleton = true
-				vex = true
-				wandering_trader = true
-				salmon = true
-				piglin_brute = true
-				breeze = true
-				nautilus = true
-				ocelot = true
-				furnace_minecart = true
-				pale_oak_chest_boat = true
-				acacia_boat = true
-				mangrove_boat = true
-				item_frame = true
-				phantom = true
-				ender_dragon = true
-				sulfur_cube = true
-				leash_knot = true
-				evoker = true
-				marker = true
-				glow_squid = true
-				warden = true
-				squid = true
-				shulker_bullet = true
-				enderman = true
-				dragon_fireball = true
-				copper_golem = true
-				sniffer = true
-				chicken = true
-				dark_oak_boat = true
-				trader_llama = true
-				donkey = true
-				bogged = true
-				bamboo_chest_raft = true
-				bamboo_raft = true
-				fox = true
-				camel_husk = true
-				mangrove_chest_boat = true
-				cherry_boat = true
-				iron_golem = true
-				zombified_piglin = true
-				cat = true
-				wind_charge = true
-				ghast = true
-				sheep = true
-				player = true
-				pufferfish = true
-				trident = true
-				villager = true
-				ominous_item_spawner = true
-				skeleton_horse = true
-				fishing_bobber = true
-				text_display = true
-				polar_bear = true
-				poplar_boat = true
-				hopper_minecart = true
-				falling_block = true
-				painting = true
-				interaction = true
-				wither = true
-				spruce_chest_boat = true
-
-			[light_sources.settings.entities.farmersdelight]
-				rotten_tomato = true
-
-			[light_sources.settings.entities.rails-revamped]
-				copper_minecart = true
-
-			[light_sources.settings.entities.thecopperierage]
-				dispenser_minecart = true
-				crate_minecart = true
-				jukebox_minecart = true
-				dropper_minecart = true
-
-			[light_sources.settings.entities.yo_hooks]
-				hook_entity = true
-
-			[light_sources.settings.entities.rearm]
-				axe = true
-
-			[light_sources.settings.entities.glow_sticks]
-				glow_stick_magenta = true
-				glow_stick_orange = true
-				glow_stick_aqua = true
-				glow_stick_green = true
-				glow_stick_ginger = true
-				glow_stick_black = true
-				glow_stick_amber = true
-				glow_stick_verdant = true
-				glow_stick_brown = true
-				glow_stick_tan = true
-				glow_stick_lime = true
-				glow_stick_rose = true
-				glow_stick_beige = true
-				glow_stick_cyan = true
-				glow_stick_teal = true
-				glow_stick_mint = true
-				glow_stick_blue = true
-				glow_stick_gray = true
-				glow_stick_light_gray = true
-				glow_stick_purple = true
-				glow_stick_indigo = true
-				glow_stick_light_blue = true
-				glow_stick_maroon = true
-				glow_stick_forest = true
-				glow_stick_pink = true
-				glow_stick_navy = true
-				glow_stick_olive = true
-				glow_stick_white = true
-				glow_stick_coral = true
-				glow_stick_red = true
-				glow_stick_yellow = true
-				glow_stick_slate = true
-
-			[light_sources.settings.entities.hearthandharvest]
-				thrown_horseshoe = true
-				manure_projectile = true
-				crow = true
-				thrown_pitchfork = true
-				thrown_cleaver = true
-
-[debug]
-	active_dynamic_lighting_cells = false
-	display_dynamic_lighting_chunk_rebuild = false
-	display_behavior_bounding_box = false
-
 [adaptive_ticking]
-	# Reduces how often sources behind the camera get ticked.
-	background_sleep = true
 	# How far away (in chunks) until light sources get ticked less often.
 	slow = 5
 	# How far away (in chunks) until light sources get ticked even less often.
 	slower = 8
+	# Reduces how often sources behind the camera get ticked.
+	background_sleep = true
+
+# Light sources settings.
+[light_sources]
+	# Enable entities light source.
+	entities = true
+	# Enable first-person player light source.
+	self = true
+	# Enables water-sensitive light sources check. This means that water-sensitive items will not light up when submerged in water.
+	water_sensitive_check = true
+	# Creeper lighting mode. May be off, simple or fancy.
+	creeper = "simple"
+	# TNT lighting mode. May be off, simple or fancy.
+	tnt = "off"
+	# Enables dynamic lighting of beacon or end gateway beams.
+	beam = true
+	# Enables dynamic lighting of firefly particles from Firefly Bushes.
+	firefly = true
+	# Enables dynamic lighting of Guardian's lasers. This also can be toggled off by disabling Guardian dynamic lighting.
+	guardian_laser = true
+	# Enables dynamic lighting of the Warden's sonic boom attack particles.
+	sonic_boom = true
+	# Enables dynamic lighting for entities that have the Glowing effect.
+	glowing_effect = true
+
+[light_sources.settings.entities.minecraft]
+	glow_item_frame = false
