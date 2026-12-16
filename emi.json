@@ -1,6 +1,9 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:waystones:andesite_waystone",
+    "item:minecraft:heavy_core",
+    "item:minecraft:mace",
     "item:minecraft:trident{\"minecraft:enchantments\":{\"minecraft:lunge\":1},\"minecraft:trim\":{material:\"minecraft:amethyst\",pattern:\"tooltrims:tracks\"}}",
     "item:thecopperierage:minecart_coupling",
     "item:minecraft:resin_clump",
@@ -73,7 +76,6 @@
     "item:farmersdelight:organic_compost",
     "item:farmersdelight:tree_bark",
     "item:hearthandharvest:mulch",
-    "item:minecraft:mace",
     "item:minecraft:blaze_powder",
     {
       "type": "item",
@@ -241,7 +243,9 @@
     "item:farmersdelight:onion",
     "item:farmersdelight:wild_onions"
   ],
-  "craft_history": [],
+  "craft_history": [
+    "mapstitch:atlas"
+  ],
   "recipe_defaults": {
     "added": [],
     "tags": {},

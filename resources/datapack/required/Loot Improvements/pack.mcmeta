@@ -2,6 +2,6 @@
        "pack": {
 			"min_format": 121,
 			"max_format": 121,
-			"description": "Remove most of ores discard on air exposure rate. Generate more ancient debris."
+			"description": "Add Loot to Blocks, Chests and Trial Spawners"
        }
    }

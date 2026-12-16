@@ -1,0 +1,29 @@
+{
+  "targets": [
+    "minecraft:blocks/packed_ice",
+    "minecraft:blocks/blue_ice"
+  ],
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:inverted",
+        "term": "minecraft:tool/can_silk_touch"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ice_ball",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 4
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

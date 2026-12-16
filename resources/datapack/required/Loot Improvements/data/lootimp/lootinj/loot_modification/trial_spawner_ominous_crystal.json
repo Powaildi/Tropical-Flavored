@@ -1,0 +1,25 @@
+{
+  "targets": [
+    "minecraft:spawners/ominous/trial_chamber/consumables",
+    "minecraft:spawners/ominous/trial_chamber/key"
+  ],
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "reliable_requiem:crystal_shard",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 4,
+              "max": 10
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
