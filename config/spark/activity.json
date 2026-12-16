@@ -5,6 +5,19 @@
       "name": "Powaildi",
       "uniqueId": "ef2dcdb6-ff8a-3723-9c56-454d08a61071"
     },
+    "time": 1797432542918,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/gEPr1R5WuJ"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Powaildi",
+      "uniqueId": "ef2dcdb6-ff8a-3723-9c56-454d08a61071"
+    },
     "time": 1797416811574,
     "type": "Profiler",
     "data": {

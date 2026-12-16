@@ -1,7 +1,7 @@
 {
   "type": "hearthandharvest:fermenting",
   "experience": 1.0,
-  "ferment_time": 120,
+  "ferment_time": 200,
   "ingredients": [
     "minecraft:slime_ball"
   ],

@@ -280,8 +280,8 @@ key_key.yo_hooks.prevent_use:key.keyboard.unknown
 key_zoomify.key.zoom:key.keyboard.c
 key_zoomify.key.zoom.secondary:key.keyboard.unknown
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
-key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.u
 key_key.punchy.triggerable.hyperpunchy_map_look:key.keyboard.g
+key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.u
 key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.unknown
 key_key.punchy_moves.camera_toggle_v:key.keyboard.v
 key_key.punchy_moves.camera_editor:key.keyboard.f7

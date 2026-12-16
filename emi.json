@@ -1,28 +1,67 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:minecraft:trident{\"minecraft:enchantments\":{\"minecraft:lunge\":1},\"minecraft:trim\":{material:\"minecraft:amethyst\",pattern:\"tooltrims:tracks\"}}",
+    "item:thecopperierage:minecart_coupling",
+    "item:minecraft:resin_clump",
+    "item:tooltrims:frost_template",
+    "item:minecraft:magma_cream",
+    "item:minecraft:magma_block",
+    "item:minecraft:raw_iron_block",
+    "item:minecraft:raw_copper_block",
+    {
+      "type": "item",
+      "id": "minecraft:oak_log",
+      "amount": 255
+    },
+    "item:minecraft:raw_copper",
+    "item:minecraft:raw_gold",
+    "item:minecraft:raw_gold_block",
+    "item:minecraft:raw_iron",
+    "item:minecraft:redstone",
+    "item:minecraft:breeze_rod",
+    "item:minecraft:blaze_rod",
+    "item:minecraft:heart_of_the_sea",
+    "item:minecraft:iron_ingot",
+    "item:minecraft:torch",
+    "item:minecraft:copper_torch",
+    "item:farmersdelight:bamboo_basket",
+    {
+      "type": "item",
+      "id": "farmersdelight:canvas",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "hearthandharvest:corn_husk",
+      "amount": 5
+    },
+    {
+      "type": "item",
+      "id": "minecraft:string",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "hearthandharvest:cotton",
+      "amount": 9
+    },
+    "item:hearthandharvest:cotton_bale",
+    "item:hearthandharvest:cotton_candy",
+    "item:waystones:warp_plate",
+    "item:waystones:twinbound_feather",
+    "item:hearthandharvest:crow_feather",
     "item:minecraft:map",
     "item:minecraft:paper",
     "item:chalk:chalk_box",
     "item:minecraft:warped_fungus_on_a_stick{\"minecraft:custom_data\":{\"wandering_trader_maps:compass_map_tracker\":1b},\"minecraft:item_model\":\"minecraft:compass\",\"minecraft:item_name\":{fallback:\"Compass Map Tracker\",translate:\"wandering_trader_maps.item.compass_map_tracker\"},\"minecraft:rarity\":\"uncommon\"}",
-    "item:hearthandharvest:corn_husk",
     "item:minecraft:slime_block",
     {
       "type": "item",
       "id": "minecraft:slime_ball",
       "amount": 44
     },
-    {
-      "type": "item",
-      "id": "minecraft:magma_cream",
-      "amount": 20
-    },
     "item:minecraft:glow_ink_sac",
-    {
-      "type": "item",
-      "id": "minecraft:redstone",
-      "amount": 62
-    },
     "item:minecraft:glowstone_dust",
     {
       "type": "fluid",
@@ -136,7 +175,6 @@
     "item:minecraft:shield",
     "item:rearm:netherite_bow",
     "item:rearm:netherite_shield",
-    "item:minecraft:trident",
     "item:hearthandharvest:pitchfork",
     "#item:waystones:warp_stones",
     "item:waystones:warp_stone",
@@ -185,7 +223,6 @@
       "amount": 20250
     },
     "item:hearthandharvest:blueberry_juice",
-    "item:waystones:twinbound_feather",
     "item:chalk:chalk",
     "item:minecraft:calcite",
     "item:minecraft:bundle{\"minecraft:bundle_contents\":[{id:\"minecraft:pumpkin_seeds\"},{id:\"farmersdelight:cabbage_seeds\"},{count:4,id:\"minecraft:spruce_log\"},{count:2,id:\"farmersdelight:rice\"},{count:3,id:\"minecraft:bread\"},{count:4,id:\"minecraft:iron_nugget\"},{count:6,id:\"minecraft:potato\"}]}",
