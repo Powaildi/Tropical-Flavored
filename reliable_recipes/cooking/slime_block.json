@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 40,
+  "experience": 1.0,
+  "ingredients": [
+    "#c:flours",
+    "#c:flours",
+    "#c:flours",
+    "#minecraft:eggs",
+    "minecraft:lime_dye",
+    "minecraft:lime_dye"
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 1,
+    "id": "minecraft:slime_block"
+  }
+}

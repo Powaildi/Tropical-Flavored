@@ -1,0 +1,5 @@
+#Whether a ghost preview of the trellis piece is shown before placing
+trellisPlacementPreview = true
+#How a watering can's loaded fertilizer is shown on its inventory slot: BAR shows a green bar above the water bar, ICON shows the loaded fertilizer in the corner
+#Allowed Values: BAR, ICON
+wateringCanFertilizerDisplay = "BAR"

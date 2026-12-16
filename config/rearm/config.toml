@@ -3,7 +3,7 @@ version = 2
 
 [bow]
 enablePerfectShot = true
-perfectShotAdditionalDamage = 2
+perfectShotAdditionalDamage = 5
 perfectShotTimeframe = 3
 enableBackstep = true
 backstepTimeframe = 5
@@ -50,7 +50,7 @@ cripplingThrowBleedingDPSIncreasePerLevel = 0.5
 cripplingThrowBaseSlownessAmplifier = 1
 cripplingThrowSlownessAmplifierIncreasePerLevel = 1
 maxTimeStuckInTarget = 240
-requireLoyaltyForRecall = true
+requireLoyaltyForRecall = false
 enableCriticalCounter = false
 disableVanillaCrits = false
 acceptKnockback = true

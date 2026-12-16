@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "minecraft:nether_wart_block"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 3,
+        "id": "minecraft:nether_wart"
+      }
+    },
+    {
+      "chance": 0.5,
+      "item": {
+        "count": 3,
+        "id": "minecraft:nether_wart"
+      }
+    }
+  ],
+  "tool": {
+    "fabric:type": "farmersdelight:item_ability",
+    "action": "axe_strip"
+  }
+}

@@ -23,7 +23,7 @@ allowedDimensions = [
 ]
 
 [globetrotter]
-enabled = true
+enabled = false
 chance = 50
 lootTables = [
     "minecraft:chests/stronghold_library",

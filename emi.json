@@ -1,7 +1,162 @@
 {
   "favorites": [],
   "lookup_history": [
+    "item:minecraft:map",
+    "item:minecraft:paper",
+    "item:chalk:chalk_box",
+    "item:minecraft:warped_fungus_on_a_stick{\"minecraft:custom_data\":{\"wandering_trader_maps:compass_map_tracker\":1b},\"minecraft:item_model\":\"minecraft:compass\",\"minecraft:item_name\":{fallback:\"Compass Map Tracker\",translate:\"wandering_trader_maps.item.compass_map_tracker\"},\"minecraft:rarity\":\"uncommon\"}",
+    "item:hearthandharvest:corn_husk",
+    "item:minecraft:slime_block",
+    {
+      "type": "item",
+      "id": "minecraft:slime_ball",
+      "amount": 44
+    },
+    {
+      "type": "item",
+      "id": "minecraft:magma_cream",
+      "amount": 20
+    },
+    "item:minecraft:glow_ink_sac",
+    {
+      "type": "item",
+      "id": "minecraft:redstone",
+      "amount": 62
+    },
+    "item:minecraft:glowstone_dust",
+    {
+      "type": "fluid",
+      "id": "hearthandharvest:glow_berry_juice",
+      "amount": 40500
+    },
+    "item:minecraft:glow_berries",
+    "item:hearthandharvest:keg",
+    "item:farmersdelight:organic_compost",
+    "item:farmersdelight:tree_bark",
+    "item:hearthandharvest:mulch",
+    "item:minecraft:mace",
+    "item:minecraft:blaze_powder",
+    {
+      "type": "item",
+      "id": "hearthandharvest:flour",
+      "amount": 2
+    },
+    "item:minecraft:wheat",
+    "item:farmersdelight:wheat_dough",
+    "item:minecraft:crying_obsidian",
+    "item:hearthandharvest:green_grape_juice",
+    {
+      "type": "fluid",
+      "id": "hearthandharvest:green_grape_juice",
+      "amount": 40500
+    },
+    "item:minecraft:blue_ice",
+    "item:minecraft:packed_ice",
+    "item:minecraft:ice",
+    "item:minecraft:nether_wart_block",
+    "item:minecraft:cracked_stone_bricks",
+    {
+      "type": "item",
+      "id": "minecraft:gravel",
+      "amount": 46
+    },
+    {
+      "type": "item",
+      "id": "minecraft:nether_wart",
+      "amount": 3
+    },
+    "item:minecraft:goat_horn",
+    "item:thecopperierage:copper_horn",
+    "item:minecraft:glowstone",
+    "item:farmersdelight:tomato_seeds",
+    "#item:c:seeds",
+    {
+      "type": "item",
+      "id": "hearthandharvest:sunflower_seeds",
+      "amount": 2
+    },
+    "item:minecraft:shroomlight",
+    "item:minecraft:egg",
+    "item:minecraft:lime_dye",
+    "item:hearthandharvest:stomping_basin",
+    "item:minecraft:sand",
+    "item:hearthandharvest:caramel_apple",
+    "item:hearthandharvest:caramel",
+    {
+      "type": "item",
+      "id": "minecraft:apple",
+      "amount": 4
+    },
+    {
+      "type": "fluid",
+      "id": "hearthandharvest:apple_cider",
+      "amount": 40500
+    },
+    "item:hearthandharvest:cask",
+    "item:minecraft:composter",
+    "item:minecraft:cobblestone",
+    "item:minecraft:coarse_dirt",
+    "item:farmersdelight:cutting_board",
+    "item:minecraft:tnt",
+    "item:minecraft:lava_bucket",
+    {
+      "type": "item",
+      "id": "tooltrims:tracks_template",
+      "amount": 2
+    },
+    "item:hearthandharvest:salt",
+    "item:farmersdelight:cooking_pot",
+    "item:hearthandharvest:brine_bucket",
+    {
+      "type": "fluid",
+      "id": "hearthandharvest:brine",
+      "amount": 20250
+    },
+    {
+      "type": "item",
+      "id": "minecraft:beetroot",
+      "amount": 2
+    },
+    "item:hearthandharvest:pickled_beetroots",
+    {
+      "type": "fluid",
+      "id": "minecraft:water",
+      "amount": 20250
+    },
+    {
+      "type": "item",
+      "id": "hearthandharvest:hops",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "minecraft:snowball",
+      "amount": 64
+    },
+    "item:minecraft:shield",
+    "item:rearm:netherite_bow",
+    "item:rearm:netherite_shield",
+    "item:minecraft:trident",
+    "item:hearthandharvest:pitchfork",
+    "#item:waystones:warp_stones",
+    "item:waystones:warp_stone",
+    "item:hearthandharvest:netherite_cleaver{\"minecraft:enchantments\":{\"minecraft:loyalty\":3}}",
+    "item:minecraft:sulfur",
+    "item:reliable_requiem:crystal_heart",
+    "item:minecraft:ochre_froglight",
+    "item:minecraft:pearlescent_froglight",
+    "item:minecraft:verdant_froglight",
+    "item:minecraft:end_rod",
+    "item:minecraft:white_banner{\"minecraft:banner_patterns\":[{color:\"cyan\",pattern:\"minecraft:rhombus\"},{color:\"light_gray\",pattern:\"minecraft:stripe_bottom\"},{color:\"gray\",pattern:\"minecraft:stripe_center\"},{color:\"light_gray\",pattern:\"minecraft:border\"},{color:\"black\",pattern:\"minecraft:stripe_middle\"},{color:\"light_gray\",pattern:\"minecraft:half_horizontal\"},{color:\"light_gray\",pattern:\"minecraft:circle\"},{color:\"black\",pattern:\"minecraft:border\"}],\"minecraft:item_name\":{translate:\"block.minecraft.ominous_banner\"},\"minecraft:rarity\":\"uncommon\",\"minecraft:tooltip_display\":{hidden_components:[\"minecraft:banner_patterns\"]}}",
+    "item:reliable_requiem:crystal_shard",
+    "item:minecraft:oak_planks",
+    "item:minecraft:sulfur_spike",
     "item:minecraft:ice_ball",
+    "item:minecraft:straw_bed",
+    "item:minecraft:gunpowder",
+    "item:farmersdelight:straw_bed",
+    "item:farmersdelight:straw",
+    "item:minecraft:flint",
     "item:minecraft:spectral_arrow",
     "item:minecraft:bow",
     "item:minecraft:name_tag",
@@ -14,14 +169,6 @@
     "item:farmersdelight:glow_berry_custard",
     "item:hearthandharvest:glow_berry_jam",
     "item:hearthandharvest:glow_berry_wine",
-    "item:rearm:netherite_bow",
-    "item:minecraft:mace{\"minecraft:enchantments\":{\"minecraft:density\":50}}",
-    "item:hearthandharvest:pitchfork",
-    {
-      "type": "item",
-      "id": "tooltrims:tracks_template",
-      "amount": 2
-    },
     "item:minecraft:diamond",
     "item:minecraft:shulker_shell",
     "item:waystones:redstone_warp_stone",
@@ -39,20 +186,15 @@
     },
     "item:hearthandharvest:blueberry_juice",
     "item:waystones:twinbound_feather",
-    "item:minecraft:egg",
     "item:chalk:chalk",
     "item:minecraft:calcite",
     "item:minecraft:bundle{\"minecraft:bundle_contents\":[{id:\"minecraft:pumpkin_seeds\"},{id:\"farmersdelight:cabbage_seeds\"},{count:4,id:\"minecraft:spruce_log\"},{count:2,id:\"farmersdelight:rice\"},{count:3,id:\"minecraft:bread\"},{count:4,id:\"minecraft:iron_nugget\"},{count:6,id:\"minecraft:potato\"}]}",
     "item:minecraft:diamond_block",
     "item:thecopperierage:cupric_lantern",
-    "item:farmersdelight:cutting_board",
     "item:hearthandharvest:fertilizer_bag",
-    "item:hearthandharvest:flour",
     "item:hearthandharvest:trough",
-    "item:farmersdelight:straw_bed",
     "item:farmersdelight:straw_bale",
     "item:farmersdelight:wooden_basket",
-    "item:hearthandharvest:netherite_cleaver",
     [
       "item:hearthandharvest:flint_cleaver",
       "item:hearthandharvest:iron_cleaver",
@@ -67,7 +209,9 @@
     "added": [],
     "tags": {},
     "resolutions": {},
-    "disabled": []
+    "disabled": [
+      "minecraft:packed_ice"
+    ]
   },
   "hidden_stacks": []
 }

@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        "hearthandharvest:corn_husk",
+        "hearthandharvest:corn_husk",
+        "hearthandharvest:corn_husk"
+    ],
+    "result": {
+        "count": 12,
+        "id": "minecraft:paper"
+    }
+}

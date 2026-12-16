@@ -10,6 +10,12 @@ clientAuthoritativeAim = true
 # sub-checks run, so a tick that lands no effect at all still burns the cooldown.
 # On = only lock once stabAttack actually returns true.
 cooldownOrderFix = true
+# Make every charge hit that produces an effect also deal damage.
+# Vanilla only applies damage when the relative-speed damage condition passes;
+# a hit below that threshold deals knockback or dismount only. On = any hit that
+# produces knockback, dismount or damage always deals damage (base + speed bonus).
+# Off = vanilla. A hit meeting none of the three conditions still misses.
+alwaysDealDamage = true
 # Whether a non-jab swing keeps the spear's own (long) swing duration.
 # A spear's SWING_ANIMATION duration is attackDuration*20 (23 ticks for netherite);
 # ordinary items use 6. False matches current vanilla; true keeps the heavy feel.

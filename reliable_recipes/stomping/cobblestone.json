@@ -1,0 +1,10 @@
+{
+  "type": "hearthandharvest:stomping",
+  "ingredients": [
+    "minecraft:cobblestone"
+  ],
+  "result_item": {
+    "count": 1,
+    "id": "minecraft:gravel"
+  }
+}

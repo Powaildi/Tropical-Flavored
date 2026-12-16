@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "misc",
+    "key": {
+        "#": "reliable_requiem:crystal_shard",
+        "&": "minecraft:diamond_block"
+    },
+    "pattern": [
+        "###",
+        "#&#",
+        "###"
+    ],
+    "result": {
+        "count": 1,
+        "id": "reliable_requiem:crystal_heart"
+    }
+}

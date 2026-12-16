@@ -1,0 +1,17 @@
+{
+  "type": "hearthandharvest:fermenting",
+  "experience": 1.0,
+  "ferment_time": 120,
+  "ingredients": [
+    "minecraft:slime_ball"
+  ],
+  "input_fluid": {
+    "amount": 50,
+    "fluid": "minecraft:lava"
+  },
+  "recipe_book_tab": "misc",
+  "result_item": {
+    "count": 1,
+    "id": "minecraft:magma_cream"
+  }
+}

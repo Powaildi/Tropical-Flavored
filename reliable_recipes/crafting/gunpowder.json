@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        "minecraft:sulfur_spike",
+        "#minecraft:coals",
+        "#minecraft:coals",
+        "minecraft:bone_meal",
+        "minecraft:bone_meal",
+        "minecraft:sugar",
+        "minecraft:sugar"
+    ],
+    "result": {
+        "count": 6,
+        "id": "minecraft:gunpowder"
+    }
+}
+

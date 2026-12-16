@@ -1,0 +1,8 @@
+[
+  {
+    "action": "replace_input",
+    "target": "minecraft:glow_ink_sac",
+    "replacement": "#glow_sticks:glow_item",
+    "id": "minecraft:glow_item_frame"
+  }
+]

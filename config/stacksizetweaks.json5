@@ -18,12 +18,14 @@
 	enchantedBookStackLimit: 16,
 	nonStackableStackLimit: 1,
 	overrides: [
-		"minecraft:example_item=64",
-		"minecraft:cake=8"
+		"minecraft:leaf_litter=512",
+		"hearthandharvest:carrot_cake=64",
+		"minecraft:cake=64",
+		"minecraft:example_item=64"
 	],
 	containerOverrides: [
-		"minecraft:example_container=64",
-		"minecraft:hopper=64"
+		"minecraft:hopper=64",
+		"minecraft:example_container=64"
 	],
 	pickUpAmount: 64,
 	pickUpPercentage: 25

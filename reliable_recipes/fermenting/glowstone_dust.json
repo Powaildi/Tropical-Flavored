@@ -1,0 +1,17 @@
+{
+  "type": "hearthandharvest:fermenting",
+  "experience": 1,
+  "ferment_time": 120,
+    "ingredients": [
+    "minecraft:redstone"
+  ],
+  "input_fluid": {
+    "amount": 50,
+    "fluid": "hearthandharvest:glow_berry_wine"
+  },
+  "recipe_book_tab": "misc",
+  "result_item": {
+    "count": 1,
+    "id": "minecraft:glowstone_dust"
+  }
+}

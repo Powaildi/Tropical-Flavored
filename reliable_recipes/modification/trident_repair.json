@@ -1,0 +1,12 @@
+[
+    {
+        "action": "set_repair_material",
+        "target": "minecraft:trident",
+        "material": ["minecraft:prismarine_crystals","minecraft:prismarine_shard"]
+    },
+    {
+        "action": "set_repair_material",
+        "target": "hearthandharvest:pitchfork",
+        "material": "minecraft:iron_ingot"
+    }
+]
