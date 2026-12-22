@@ -1,0 +1,11 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:speed",
+            "duration_ticks": 1800,
+            "amplifier": 0,
+            "probability": 1.0
+        }
+    ]
+}

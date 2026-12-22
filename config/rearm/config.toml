@@ -36,7 +36,7 @@ chargeBar = true
 [sword]
 enableCriticalCounter = true
 criticalCounterTimeframe = 10
-disableVanillaCrits = true
+disableVanillaCrits = false
 improvedSweepingEdge = true
 sweepingEdgeAdditionalDamagePerMob = 1.0
 maxMobAmountUsedForDamageIncrease = 10
@@ -120,7 +120,7 @@ improvedSneaking = true
 detectionRangeReduction = 80
 infinityFix = true
 infinimending = false
-craftTippedArrowsWithRegularPotions = true
+craftTippedArrowsWithRegularPotions = false
 hideDisabledItemsFromRecipeViewers = true
 
 [bugFixes]

@@ -18,6 +18,7 @@
 	enchantedBookStackLimit: 16,
 	nonStackableStackLimit: 1,
 	overrides: [
+		"minecraft:potion=16",
 		"minecraft:leaf_litter=512",
 		"hearthandharvest:carrot_cake=64",
 		"minecraft:cake=64",

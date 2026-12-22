@@ -1,0 +1,29 @@
+{
+        "effects": 
+    [
+        {
+            "effect": "farmersdelight:nourishment",
+            "duration_ticks": 144000,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:glowing",
+            "duration_ticks": 144000,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:luck",
+            "duration_ticks": 144000,
+            "amplifier": 3,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:health_boost",
+            "duration_ticks": 144000,
+            "amplifier": 4,
+            "probability": 1.0
+        }
+    ]
+}

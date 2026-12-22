@@ -1,0 +1,16 @@
+{
+    "effects": [
+        {
+            "effect": "minecraft:hunger",
+            "duration_ticks": 60,
+            "amplifier": 0,
+            "probability": 0.3
+        },
+        {
+            "effect": "minecraft:nausea",
+            "duration_ticks": 300,
+            "amplifier": 0,
+            "probability": 0.7
+        }
+    ]
+}

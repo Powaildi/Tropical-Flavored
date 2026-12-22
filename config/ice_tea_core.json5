@@ -1,0 +1,38 @@
+{
+	// Chance (in percent) for a natural zombie horse jockey to be decorated on Easy difficulty.
+	zombieHorseJockeyEasy: 0,
+	// Chance (in percent) for a natural zombie horse jockey to be decorated on Normal difficulty.
+	zombieHorseJockeyNormal: 15,
+	// Chance (in percent) for a natural zombie horse jockey to be decorated on Hard difficulty.
+	zombieHorseJockeyHard: 25,
+	// Chance (in percent) for a natural zombie horse jockey to be decorated during Halloween, overriding the difficulty value.
+	zombieHorseJockeyHalloween: 65,
+	// Chance (in percent) for a natural spider jockey to be decorated on Easy difficulty.
+	spiderJockeyEasy: 0,
+	// Chance (in percent) for a natural spider jockey to be decorated on Normal difficulty.
+	spiderJockeyNormal: 15,
+	// Chance (in percent) for a natural spider jockey to be decorated on Hard difficulty.
+	spiderJockeyHard: 25,
+	// Chance (in percent) for a natural spider jockey to be decorated during Halloween, overriding the difficulty value.
+	spiderJockeyHalloween: 65,
+	// Chance (in percent) for a piglin to spawn with a yellow leather cap and spectral arrows on Easy difficulty.
+	yellowLeatherCapPiglinEasy: 0,
+	// Chance (in percent) for a piglin to spawn with a yellow leather cap and spectral arrows on Normal difficulty.
+	yellowLeatherCapPiglinNormal: 0,
+	// Chance (in percent) for a piglin to spawn with a yellow leather cap and spectral arrows on Hard difficulty.
+	yellowLeatherCapPiglinHard: 5,
+	// Chance (in percent) for a piglin spawning in a Piglin Bastion to get a yellow leather cap and spectral arrows, overriding the difficulty value. Only applies to piglins.
+	yellowLeatherCapPiglinBastion: 15,
+	// Chance (in percent) for a skeleton to spawn with a yellow leather cap and spectral arrows on Easy difficulty.
+	yellowLeatherCapSkeletonEasy: 0,
+	// Chance (in percent) for a skeleton to spawn with a yellow leather cap and spectral arrows on Normal difficulty.
+	yellowLeatherCapSkeletonNormal: 0,
+	// Chance (in percent) for a skeleton to spawn with a yellow leather cap and spectral arrows on Hard difficulty.
+	yellowLeatherCapSkeletonHard: 5,
+	// Minimum difficulty at which hostile mobs directly detect glowing players, ignoring line of sight and other targeting conditions.
+	glowingDetectionMinDifficulty: "HARD",
+	// Remove the vanilla speed penalty for mining while airborne.
+	removeFloatingMiningPenalty: true,
+	// Extra scale (in percent) applied to blocks rendered on a wearer's head to avoid z-fighting with the head. Default 2%.
+	wornHeadBlockScalePercent: 2
+}

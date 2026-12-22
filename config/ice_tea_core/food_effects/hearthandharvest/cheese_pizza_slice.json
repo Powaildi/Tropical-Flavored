@@ -1,0 +1,17 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "farmersdelight:nourishment",
+            "duration_ticks": 1200,
+            "amplifier": 1,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:strength",
+            "duration_ticks": 1800,
+            "amplifier": 0,
+            "probability": 1.0
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:jump_boost",
+            "duration_ticks": 3600,
+            "amplifier": 0,
+            "probability": 1.0
+        }
+    ]
+}

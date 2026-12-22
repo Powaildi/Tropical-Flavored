@@ -1,0 +1,15 @@
+{
+  "food": {
+    "nutrition": 6,
+    "saturation": 9.6,
+    "can_always_eat": true
+  },
+  "effects": [
+    {
+      "effect": "minecraft:regeneration",
+      "duration_ticks": 100,
+      "amplifier": 0,
+      "probability": 1.0
+    }
+  ]
+}

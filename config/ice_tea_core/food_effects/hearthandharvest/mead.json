@@ -1,0 +1,23 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "hearthandharvest:drunk",
+            "duration_ticks": 3600,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:slow_falling",
+            "duration_ticks": 3600,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:absorption",
+            "duration_ticks": 1200,
+            "amplifier": 2,
+            "probability": 1.0
+        }
+    ]
+}

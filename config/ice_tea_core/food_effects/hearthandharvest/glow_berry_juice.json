@@ -1,0 +1,17 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:glowing",
+            "duration_ticks": 600,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:night_vision",
+            "duration_ticks": 1800,
+            "amplifier": 0,
+            "probability": 1.0
+        }
+    ]
+}

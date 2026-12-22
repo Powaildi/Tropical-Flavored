@@ -33,7 +33,7 @@
 	#This setting might not be respected when not enough screen space is available.
 	#Default Value: GUI_RECTANGLE
 	#Allowed Values: NONE, GUI_SQUARE, GUI_RECTANGLE, INVENTORY_SQUARE, INVENTORY_RECTANGLE
-	widget_type = "GUI_RECTANGLE"
+	widget_type = "GUI_SQUARE"
 	#The transparency value for effect widgets with one making it opaque, and zero making it fully invisible.
 	#Default Value: 0.85
 	# Default: 0.85
