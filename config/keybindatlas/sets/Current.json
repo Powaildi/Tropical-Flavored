@@ -498,7 +498,7 @@
       "modifier": "NONE"
     },
     "key.punchy.inspect": {
-      "key": "key.keyboard.i",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy.open_main_menu": {
@@ -506,7 +506,7 @@
       "modifier": "NONE"
     },
     "key.punchy.triggerable.hyperpunchy_map_look": {
-      "key": "key.keyboard.g",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy.triggerable.punchy_sword_inspect_old": {
@@ -522,7 +522,7 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.camera_toggle_v": {
-      "key": "key.keyboard.v",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.cool_emote": {
@@ -530,7 +530,7 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.hello": {
-      "key": "key.keyboard.h",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.hello_b": {
@@ -546,7 +546,7 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.free_camera": {
-      "key": "key.keyboard.b",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.quickActions": {

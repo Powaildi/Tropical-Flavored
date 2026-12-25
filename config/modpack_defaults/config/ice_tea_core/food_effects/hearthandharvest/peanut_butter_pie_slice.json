@@ -1,0 +1,11 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:strength",
+            "duration_ticks": 600,
+            "amplifier": 1,
+            "probability": 1.0
+        }
+    ]
+}

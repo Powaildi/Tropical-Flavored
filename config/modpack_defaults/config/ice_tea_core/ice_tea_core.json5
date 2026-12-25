@@ -1,0 +1,130 @@
+{
+	// Chance (in percent) for a natural zombie horse jockey to be decorated on Easy difficulty.
+	zombieHorseJockeyEasy: 0,
+	// Chance (in percent) for a natural zombie horse jockey to be decorated on Normal difficulty.
+	zombieHorseJockeyNormal: 15,
+	// Chance (in percent) for a natural zombie horse jockey to be decorated on Hard difficulty.
+	zombieHorseJockeyHard: 25,
+	// Chance (in percent) for a natural zombie horse jockey to be decorated during Halloween, overriding the difficulty value.
+	zombieHorseJockeyHalloween: 65,
+	// Chance (in percent) for a natural spider jockey to be decorated on Easy difficulty.
+	spiderJockeyEasy: 0,
+	// Chance (in percent) for a natural spider jockey to be decorated on Normal difficulty.
+	spiderJockeyNormal: 15,
+	// Chance (in percent) for a natural spider jockey to be decorated on Hard difficulty.
+	spiderJockeyHard: 25,
+	// Chance (in percent) for a natural spider jockey to be decorated during Halloween, overriding the difficulty value.
+	spiderJockeyHalloween: 65,
+	// Chance (in percent) for a piglin to spawn with a yellow leather cap and spectral arrows on Easy difficulty.
+	yellowLeatherCapPiglinEasy: 0,
+	// Chance (in percent) for a piglin to spawn with a yellow leather cap and spectral arrows on Normal difficulty.
+	yellowLeatherCapPiglinNormal: 0,
+	// Chance (in percent) for a piglin to spawn with a yellow leather cap and spectral arrows on Hard difficulty.
+	yellowLeatherCapPiglinHard: 5,
+	// Chance (in percent) for a piglin spawning in a Piglin Bastion to get a yellow leather cap and spectral arrows, overriding the difficulty value. Only applies to piglins.
+	yellowLeatherCapPiglinBastion: 15,
+	// Chance (in percent) for a skeleton to spawn with a yellow leather cap and spectral arrows on Easy difficulty.
+	yellowLeatherCapSkeletonEasy: 0,
+	// Chance (in percent) for a skeleton to spawn with a yellow leather cap and spectral arrows on Normal difficulty.
+	yellowLeatherCapSkeletonNormal: 0,
+	// Chance (in percent) for a skeleton to spawn with a yellow leather cap and spectral arrows on Hard difficulty.
+	yellowLeatherCapSkeletonHard: 5,
+	// Comma-separated entity ids eligible to receive a generated tool and a builder sub-state when first added to a server level.
+	mobToolCarriers: "minecraft:zombie, minecraft:husk, minecraft:drowned, minecraft:vindicator, minecraft:pillager, minecraft:piglin, minecraft:wither_skeleton",
+	// Chance for an eligible mob to receive a generated tool on Easy difficulty. 0.0..1.0.
+	mobToolCarryChanceEasy: 0.0,
+	// Chance for an eligible mob to receive a generated tool on Normal difficulty. 0.0..1.0.
+	mobToolCarryChanceNormal: 0.1,
+	// Chance for an eligible mob to receive a generated tool on Hard difficulty. 0.0..1.0.
+	mobToolCarryChanceHard: 0.25,
+	// Relative weight for choosing a pickaxe when a generated tool is rolled.
+	mobToolTypeWeightPickaxe: 3,
+	// Relative weight for choosing an axe when a generated tool is rolled.
+	mobToolTypeWeightAxe: 2,
+	// Relative weight for choosing a shovel when a generated tool is rolled.
+	mobToolTypeWeightShovel: 1,
+	// Chance for a mob that received a generated tool to also receive a builder material and stock on Easy difficulty. 0.0..1.0.
+	mobBuilderCarryChanceEasy: 0.0,
+	// Chance for a mob that received a generated tool to also receive a builder material and stock on Normal difficulty. 0.0..1.0.
+	mobBuilderCarryChanceNormal: 0.35,
+	// Chance for a mob that received a generated tool to also receive a builder material and stock on Hard difficulty. 0.0..1.0.
+	mobBuilderCarryChanceHard: 0.75,
+	// Minimum builder material stock on Normal difficulty.
+	mobBuilderStockNormalMin: 8,
+	// Maximum builder material stock on Normal difficulty.
+	mobBuilderStockNormalMax: 16,
+	// Minimum builder material stock on Hard difficulty.
+	mobBuilderStockHardMin: 16,
+	// Maximum builder material stock on Hard difficulty.
+	mobBuilderStockHardMax: 32,
+	// Comma-separated item ids eligible as advanced builder materials. On Normal difficulty these are excluded; on Hard they are eligible.
+	mobBuilderAdvancedMaterials: "minecraft:stone_bricks, minecraft:cobbled_deepslate",
+	// Comma-separated builder material weights. Each entry is itemId=weight; unlisted items use weight 1.0 and weight 0 excludes the item.
+	mobBuilderMaterialWeights: "",
+	// Chance for a creeper to be selected as a breaker on Easy difficulty. 0.0..1.0.
+	mobCreeperBreakerChanceEasy: 0.0,
+	// Chance for a creeper to be selected as a breaker on Normal difficulty. 0.0..1.0.
+	mobCreeperBreakerChanceNormal: 0.15,
+	// Chance for a creeper to be selected as a breaker on Hard difficulty. 0.0..1.0.
+	mobCreeperBreakerChanceHard: 0.3,
+	// Minimum difficulty at which hostile mobs can detect glowing players through blocks. The normal distance limit and other targeting conditions still apply.
+	glowingDetectionSeeThroughBlocksMinDifficulty: "NORMAL",
+	// Minimum difficulty at which hostile mobs directly detect glowing players, ignoring line of sight, range, invisibility and other targeting conditions.
+	glowingDetectionMinDifficulty: "HARD",
+	// Tool-break execution speed multiplier on Easy difficulty. Peaceful never permits breaking.
+	mobToolBreakEasyMultiplier: 0.0,
+	// Tool-break execution speed multiplier on Normal difficulty.
+	mobToolBreakNormalMultiplier: 0.5,
+	// Tool-break execution speed multiplier on Hard difficulty.
+	mobToolBreakHardMultiplier: 1.0,
+	// Path type used for breakable soil blocks. BLOCKED disables the category.
+	mobToolBreakSoilNodeType: "DAMAGING_IN_NEIGHBOR",
+	// Path type used for breakable wood blocks. BLOCKED disables the category.
+	mobToolBreakWoodNodeType: "DAMAGING_IN_NEIGHBOR",
+	// Path type used for breakable stone blocks. BLOCKED disables the category.
+	mobToolBreakStoneNodeType: "FIRE_IN_NEIGHBOR",
+	// Path type used for breakable glass blocks. BLOCKED disables the category.
+	mobToolBreakGlassNodeType: "FIRE_IN_NEIGHBOR",
+	// Maximum vertical distance between the mob and its player target for breaking. Set to 0 or below to disable the check.
+	mobToolBreakVerticalDistanceLimit: 24,
+	// Allow mobs to break blocks with block entities through their normal categories.
+	mobToolBreakBlockEntityBreakable: false,
+	// Abandon a block that has been mined for this many ticks and clear the mob's path. Set to 0 or below to disable the timeout.
+	mobToolBreakTimeoutTicks: 60,
+	// Test only. Replace each mined block with a level 15 light block instead of destroying it. Default off.
+	mobToolBreakTestReplaceWithLight: false,
+	// Global switch for the builder layer.
+	mobBuilderEnabled: true,
+	// Maximum horizontal distance between the mob and the player target for building.
+	mobBuilderHorizontalRange: 6,
+	// Minimum ticks between builder actions.
+	mobBuilderEvaluationIntervalTicks: 30,
+	// Allow the builder to stack blocks under itself to gain height when navigation fails and the target is too close horizontally for a staircase.
+	mobBuilderPillarEnabled: true,
+	// Remove the vanilla speed penalty for mining while airborne.
+	removeFloatingMiningPenalty: true,
+	// Maximum durability of the trident. Must be an integer greater than or equal to 1. Default 750.
+	tridentDurability: 750,
+	// Extra entity interaction range added while holding the trident in the main hand, as a minecraft:entity_interaction_range attribute modifier. Set to 0 to disable. Default 2.0.
+	tridentAttackRangeBonus: 2.0,
+	// Allow Riptide to launch the player without being in water or rain. Each dry use costs 1 extra durability and uses the configured speed multiplier.
+	tridentRiptideWithoutWater: true,
+	// Launch speed multiplier for Riptide used without water or rain, from 0.0 to 1.0. Default 0.5.
+	tridentRiptideWithoutWaterSpeed: 0.5,
+	// Time in minutes before a trident thrown by a player despawns. Set to 0 to never despawn. Default 10.
+	tridentThrownDespawnMinutes: 10,
+	// Duration in minutes that a trident thrown by a player glows. Set to 0 to disable glowing. Default 10.
+	tridentThrownGlowMinutes: 10,
+	// When Waystones is installed and the player has not activated any waystone, using a return scroll teleports the player to their respawn point, or to the world spawn if they have no valid respawn point. The scroll is consumed.
+	returnScrollFallbackToRespawn: true,
+	// Teleport immediately when using the Waystones return scroll. When disabled, the scroll uses returnScrollUseDurationTicks.
+	returnScrollImmediateTeleport: true,
+	// Use duration of the Waystones return scroll in ticks (20 ticks = 1 second) when immediate teleport is disabled. Default 32, the same as Waystones' default.
+	returnScrollUseDurationTicks: 32,
+	// Cooldown in ticks applied after using the Waystones return scroll (20 ticks = 1 second). Set to 0 to disable the cooldown. Default 20 ticks. Takes effect on the next game start.
+	returnScrollCooldownTicks: 20,
+	// Extra scale (in percent) applied to blocks rendered on a wearer's head to avoid z-fighting with the head. Default 2%.
+	wornHeadBlockScalePercent: 2,
+	// Add one extra Heavy Core to an ominous vault's loot for a player who has not yet completed the Revaulting advancement. The check is made before vanilla awards the advancement.
+	ominousVaultFirstRewardExtraHeavyCore: true
+}

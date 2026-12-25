@@ -1,38 +1,6 @@
 {
   "name": "Current",
   "bindings": {
-    "crafting_on_a_stick.key.open_curios": {
-      "key": "key.keyboard.v",
-      "modifier": "NONE"
-    },
-    "create.keyinfo.rotate_menu": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "create.keyinfo.toolbelt": {
-      "key": "key.keyboard.left.alt",
-      "modifier": "NONE"
-    },
-    "create.keyinfo.toolmenu": {
-      "key": "key.keyboard.left.alt",
-      "modifier": "NONE"
-    },
-    "dsurround.text.keybind.diagnosticHud": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "dsurround.text.keybind.individualSoundConfig": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "dsurround.text.keybind.lightLevelHud": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "dsurround.text.keybind.modConfigurationMenu": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
     "inventorymanagement.keybind.hotbar_swap.modifier": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
@@ -63,10 +31,6 @@
     },
     "key.back": {
       "key": "key.keyboard.s",
-      "modifier": "NONE"
-    },
-    "key.carry.desc": {
-      "key": "key.keyboard.left.shift",
       "modifier": "NONE"
     },
     "key.chat": {
@@ -253,42 +217,6 @@
       "key": "key.keyboard.q",
       "modifier": "NONE"
     },
-    "key.easy_mob_spawn_control.openspawncrontrolscreen": {
-      "key": "key.keyboard.semicolon",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.continuous_twirl_l": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.continuous_twirl_l_two": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.continuous_twirl_r": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.continuous_twirl_r_two": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.open_settings": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.toggle": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.twirl_random": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.elytratrails.twirl_random_two": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
     "key.entityculling.toggle": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
@@ -366,22 +294,6 @@
       "modifier": "NONE"
     },
     "key.iteminteractions.toggle_item_held_by_cursor_tooltip": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.itemswapper.itemswitcher": {
-      "key": "key.keyboard.r",
-      "modifier": "NONE"
-    },
-    "key.itemswapper.openInventory": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.itemswapper.restock": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.itemswapper.storeaway": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
@@ -553,20 +465,12 @@
       "key": "key.keyboard.right.bracket",
       "modifier": "NONE"
     },
-    "key.kinetic.dash": {
-      "key": "key.keyboard.left.control",
-      "modifier": "NONE"
-    },
-    "key.kinetic.wall_jump": {
-      "key": "key.keyboard.left.shift",
-      "modifier": "NONE"
-    },
     "key.left": {
       "key": "key.keyboard.a",
       "modifier": "NONE"
     },
-    "key.lilt.toggle_overlay": {
-      "key": "key.keyboard.f7",
+    "key.liteminer.veinmine": {
+      "key": "key.keyboard.grave.accent",
       "modifier": "NONE"
     },
     "key.loadToolbarActivator": {
@@ -574,10 +478,6 @@
       "modifier": "NONE"
     },
     "key.modernui.openCenter": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.modernui.zoom": {
       "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
@@ -593,16 +493,12 @@
       "key": "key.keyboard.tab",
       "modifier": "NONE"
     },
-    "key.ponder.ponder": {
-      "key": "key.keyboard.w",
-      "modifier": "NONE"
-    },
     "key.preview_loot_table": {
       "key": "key.keyboard.insert",
       "modifier": "NONE"
     },
     "key.punchy.inspect": {
-      "key": "key.keyboard.i",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy.open_main_menu": {
@@ -610,7 +506,7 @@
       "modifier": "NONE"
     },
     "key.punchy.triggerable.hyperpunchy_map_look": {
-      "key": "key.keyboard.g",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy.triggerable.punchy_sword_inspect_old": {
@@ -626,7 +522,7 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.camera_toggle_v": {
-      "key": "key.keyboard.v",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.cool_emote": {
@@ -634,7 +530,7 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.hello": {
-      "key": "key.keyboard.h",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.punchy_moves.emote.hello_b": {
@@ -650,7 +546,7 @@
       "modifier": "NONE"
     },
     "key.punchy_moves.free_camera": {
-      "key": "key.keyboard.b",
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.quickActions": {
@@ -663,38 +559,6 @@
     },
     "key.right": {
       "key": "key.keyboard.d",
-      "modifier": "NONE"
-    },
-    "key.rrv.bookmark": {
-      "key": "key.keyboard.a",
-      "modifier": "NONE"
-    },
-    "key.rrv.cheatmode": {
-      "key": "key.keyboard.left.alt",
-      "modifier": "NONE"
-    },
-    "key.rrv.go_back": {
-      "key": "key.mouse.4",
-      "modifier": "NONE"
-    },
-    "key.rrv.go_forward": {
-      "key": "key.mouse.5",
-      "modifier": "NONE"
-    },
-    "key.rrv.quickcraft": {
-      "key": "key.keyboard.left.control",
-      "modifier": "NONE"
-    },
-    "key.rrv.recipe": {
-      "key": "key.keyboard.r",
-      "modifier": "NONE"
-    },
-    "key.rrv.toggle_overlay": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.rrv.usage": {
-      "key": "key.keyboard.u",
       "modifier": "NONE"
     },
     "key.saveToolbarActivator": {
@@ -727,6 +591,14 @@
     },
     "key.sprint": {
       "key": "key.keyboard.left.control",
+      "modifier": "NONE"
+    },
+    "key.stacksizetweaks.pick_up_amount": {
+      "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "key.stacksizetweaks.pick_up_percentage": {
+      "key": "key.keyboard.unknown",
       "modifier": "NONE"
     },
     "key.swapOffhand": {
@@ -765,30 +637,6 @@
       "key": "key.mouse.right",
       "modifier": "NONE"
     },
-    "key.veinminer_client.config": {
-      "key": "key.keyboard.o",
-      "modifier": "NONE"
-    },
-    "key.veinminer_client.hold": {
-      "key": "key.keyboard.grave.accent",
-      "modifier": "NONE"
-    },
-    "key.veinminer_client.toggle": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.vitrail.open_settings": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.vitrail.reload_pack": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
-    "key.vitrail.toggle_shaders": {
-      "key": "key.keyboard.unknown",
-      "modifier": "NONE"
-    },
     "key.yo_hooks.climb": {
       "key": "key.keyboard.w",
       "modifier": "NONE"
@@ -803,6 +651,10 @@
     },
     "key.yo_hooks.prevent_use": {
       "key": "key.keyboard.unknown",
+      "modifier": "NONE"
+    },
+    "keybinds.combat_roll.roll": {
+      "key": "key.keyboard.r",
       "modifier": "NONE"
     },
     "lambdynlights.key.toggle_fps_dynamic_lighting": {

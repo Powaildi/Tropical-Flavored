@@ -1,0 +1,17 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:luck",
+            "duration_ticks": 72000,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:haste",
+            "duration_ticks": 1800,
+            "amplifier": 1,
+            "probability": 1.0
+        }
+    ]
+}

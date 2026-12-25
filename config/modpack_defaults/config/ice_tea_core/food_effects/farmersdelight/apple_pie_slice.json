@@ -1,0 +1,12 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:absorption",
+            "duration_ticks": 600,
+            "amplifier": 0,
+            "probability": 1.0
+        }
+    ]
+
+}

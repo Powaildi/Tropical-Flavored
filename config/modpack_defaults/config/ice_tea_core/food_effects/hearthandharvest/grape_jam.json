@@ -1,0 +1,17 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:speed",
+            "duration_ticks": 1200,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:resistance",
+            "duration_ticks": 600,
+            "amplifier": 0,
+            "probability": 1.0
+        }
+    ]
+}

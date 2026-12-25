@@ -1,0 +1,23 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "hearthandharvest:drunk",
+            "duration_ticks": 3600,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "hearthandharvest:clarity",
+            "duration_ticks": 6000,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:night_vision",
+            "duration_ticks": 6000,
+            "amplifier": 0,
+            "probability": 1.0
+        }
+    ]
+}

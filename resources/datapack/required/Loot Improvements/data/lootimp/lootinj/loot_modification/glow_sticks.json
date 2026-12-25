@@ -1,0 +1,21 @@
+{
+  "targets": [
+    "nova_structures:chests/mineshaft_overhaul/barrel",
+    "minecraft:chests/trial_chambers/corridor"
+  ],
+  "pools": [
+    {
+      "rolls": 3,
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.75
+      },
+      "entries": [
+        { "type": "minecraft:item", "name": "glow_sticks:glow_stick_lime", "weight": 5 },
+        { "type": "minecraft:item", "name": "glow_sticks:glow_stick_white", "weight": 1 },
+        { "type": "minecraft:item", "name": "glow_sticks:glow_stick_yellow", "weight": 1 },
+        { "type": "minecraft:item", "name": "glow_sticks:glow_stick_aqua", "weight": 1 }
+      ]
+    }
+  ]
+}

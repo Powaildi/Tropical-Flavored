@@ -8,17 +8,59 @@
     }
   ],
   "lookup_history": [
-    "item:hearthandharvest:cotton_candy",
     {
-      "type": "emi:status_effect",
-      "id": "minecraft:haste"
+      "type": "item",
+      "id": "reliable_requiem:crystal_heart",
+      "amount": 61
     },
+    {
+      "type": "item",
+      "id": "minecraft:cobblestone",
+      "amount": 256
+    },
+    {
+      "type": "item",
+      "id": "minecraft:blue_ice",
+      "amount": 43
+    },
+    {
+      "type": "item",
+      "id": "minecraft:ice_ball",
+      "amount": 64
+    },
+    "item:minecraft:packed_ice",
+    "item:minecraft:wind_charge",
+    {
+      "type": "item",
+      "id": "minecraft:flow_armor_trim_smithing_template",
+      "amount": 3
+    },
+    "item:minecraft:enchanted_book{\"minecraft:stored_enchantments\":{\"hearthandharvest:harvesting\":1}}",
+    "item:rearm:netherite_bow",
+    "item:farmersdelight:diamond_knife",
+    "item:minecraft:diamond_spear{\"minecraft:trim\":{material:\"minecraft:netherite\",pattern:\"tooltrims:tracks\"}}",
+    "item:tooltrims:tracks_template",
+    "item:betterarcheology:torrent_totem",
+    {
+      "type": "item",
+      "id": "minecraft:bolt_armor_trim_smithing_template",
+      "amount": 2
+    },
+    "#item:c:drinks/milk",
     {
       "type": "item",
       "id": "hearthandharvest:batter",
       "remainder": "item:minecraft:bowl"
     },
     "item:hearthandharvest:blueberry_muffin",
+    "item:farmersdelight:pie_crust",
+    "item:hearthandharvest:blueberry_pie",
+    "item:hearthandharvest:blueberry_pie_slice",
+    "item:hearthandharvest:cotton_candy",
+    {
+      "type": "emi:status_effect",
+      "id": "minecraft:haste"
+    },
     "item:waystones:blank_scroll",
     "item:enchantingrework:endurance_enchanting_template",
     "item:hearthandharvest:raspberry_scone",
@@ -44,7 +86,6 @@
     },
     "item:farmersdelight:melon_popsicle",
     "item:farmersdelight:apple_pie_slice",
-    "item:farmersdelight:pie_crust",
     "item:hearthandharvest:grape_pie",
     "item:hearthandharvest:grape_pie_slice",
     "item:minecraft:melon_slice",
@@ -64,7 +105,6 @@
     },
     "item:hearthandharvest:jar",
     "item:hearthandharvest:cherry_pie_slice",
-    "item:minecraft:wind_charge",
     "item:hearthandharvest:caramel_apple",
     "item:hearthandharvest:apple_jam",
     "item:farmersdelight:sweet_berry_cheesecake_slice",
@@ -95,8 +135,6 @@
     "#item:c:fruits/grape",
     "item:hearthandharvest:chicken_pot_pie_slice",
     "item:hearthandharvest:carrot_cake_slice",
-    "item:hearthandharvest:blueberry_pie_slice",
-    "item:hearthandharvest:blueberry_pie",
     "item:hearthandharvest:blueberry_jam",
     "item:hearthandharvest:cherry_jam",
     "item:hearthandharvest:pickled_carrots",
@@ -204,8 +242,6 @@
     "item:farmersdelight:wheat_dough",
     "item:minecraft:crying_obsidian",
     "item:hearthandharvest:green_grape_juice",
-    "item:minecraft:blue_ice",
-    "item:minecraft:packed_ice",
     "item:minecraft:nether_wart_block",
     "item:minecraft:cracked_stone_bricks",
     {
@@ -240,16 +276,10 @@
     },
     "item:hearthandharvest:cask",
     "item:minecraft:composter",
-    "item:minecraft:cobblestone",
     "item:minecraft:coarse_dirt",
     "item:farmersdelight:cutting_board",
     "item:minecraft:tnt",
     "item:minecraft:lava_bucket",
-    {
-      "type": "item",
-      "id": "tooltrims:tracks_template",
-      "amount": 2
-    },
     "item:hearthandharvest:salt",
     "item:farmersdelight:cooking_pot",
     "item:hearthandharvest:brine_bucket",
@@ -280,14 +310,12 @@
       "amount": 64
     },
     "item:minecraft:shield",
-    "item:rearm:netherite_bow",
     "item:rearm:netherite_shield",
     "item:hearthandharvest:pitchfork",
     "#item:waystones:warp_stones",
     "item:waystones:warp_stone",
     "item:hearthandharvest:netherite_cleaver{\"minecraft:enchantments\":{\"minecraft:loyalty\":3}}",
     "item:minecraft:sulfur",
-    "item:reliable_requiem:crystal_heart",
     "item:minecraft:ochre_froglight",
     "item:minecraft:pearlescent_froglight",
     "item:minecraft:verdant_froglight",
@@ -296,7 +324,6 @@
     "item:reliable_requiem:crystal_shard",
     "item:minecraft:oak_planks",
     "item:minecraft:sulfur_spike",
-    "item:minecraft:ice_ball",
     "item:minecraft:straw_bed",
     "item:minecraft:gunpowder",
     "item:farmersdelight:straw_bed",
@@ -341,8 +368,19 @@
     "item:farmersdelight:wild_onions"
   ],
   "craft_history": [
-    "minecraft:tipped_arrow",
-    "mapstitch:atlas"
+    "hearthandharvest:blueberries_from_crate",
+    "reliable_recipes:crafting/cobblestone",
+    "reliable_recipes:crafting/map",
+    "reliable_recipes:crafting/paper",
+    "mapstitch:atlas",
+    "minecraft:stick",
+    "minecraft:mushroom_stew",
+    "minecraft:bowl",
+    "minecraft:spruce_boat",
+    "minecraft:spruce_planks",
+    "minecraft:furnace",
+    "minecraft:crafting_table",
+    "minecraft:tipped_arrow"
   ],
   "recipe_defaults": {
     "added": [],

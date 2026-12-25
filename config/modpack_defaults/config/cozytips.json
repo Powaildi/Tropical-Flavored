@@ -10,20 +10,22 @@
   "tips": [
     "Campfires can heal you over time.",
     "You may need a safe place to sleep. Press Esc to get up.",
-    "Monsters can break soft blocks and place dirt blocks",
+    "Monsters can break blocks and place blocks in Normal or abbove.",
+    "Glowing effect is a good dynamic light, but it may cause trouble.",
     "Effects related to hunger are changed now.",
     "Spears are easy to use now.",
     "Grappling Hooks are better in offhand.",
     "Repairing items in anvil no longer increases xp cost.",
+    "You can keep important items upon death and lose 1 max HP.",
+    "You may mine spawners to increase max HP.",
     "You can toggle datapacks and experimental features in game, in World Options",
     "Minecarts are faster and chainable.",
     "Hold {keybind:key.use} to throw glow sticks.",
     "Press {keybind:key.sneak} + {keybind:key.drop} to drop a stack of items.",
     "Press {keybind:key.sneak} + double {keybind:key.drop} to drop all the same items.",
-    "Press {keybind:key.kinetic.dash} to dash. Press {keybind:key.sneak} during dash to slide",
-    "Press {keybind:key.sprint} to run only.",
-    "Hold {keybind:key.kinetic.wall_jump} to cling to walls. Then Press {keybind:key.jump} to jump.",
-    "Hold {keybind:key.veinminer_client.hold} to mine veins.",
+    "Press {keybind:keybinds.combat_roll.roll} to dodge.",
+    "Hold {keybind:key.liteminer.veinmine} to mine veins.",
+    "Press {keybind:key.use} on air with a crafting table to open its gui without placing.",
     "Press {keybind:key.craftingtweaks.compress_all} to compact items in inventory, including 3x3 recipes."
   ]
 }

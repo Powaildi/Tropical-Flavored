@@ -1,0 +1,17 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:speed",
+            "duration_ticks": 2400,
+            "amplifier": 1,
+            "probability": 1.0
+        },
+        {
+            "effect": "hearthandharvest:prickly",
+            "duration_ticks": 2400,
+            "amplifier": 0,
+            "probability": 1.0
+        }
+    ]
+}

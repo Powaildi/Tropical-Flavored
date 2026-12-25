@@ -1,0 +1,35 @@
+{
+  "targets": [
+    "minecraft:chests/abandoned_mineshaft",
+    "minecraft:chests/trial_chambers/corridor"
+  ],
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.25
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "farmersdelight:glow_berry_custard",
+          "weight": 6,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "type": "minecraft:uniform",
+              "min": 1,
+              "max": 3
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "farmersdelight:gleaming_salad",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

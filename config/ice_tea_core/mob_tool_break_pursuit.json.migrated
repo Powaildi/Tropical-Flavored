@@ -1,0 +1,70 @@
+{
+  "difficultyMultiplier": {
+    "easy": 0.0,
+    "normal": 0.5,
+    "hard": 1.0
+  },
+  "nodeTypes": {
+    "soil": "DAMAGING_IN_NEIGHBOR",
+    "wood": "DAMAGING_IN_NEIGHBOR",
+    "stone": "FIRE_IN_NEIGHBOR",
+    "glass": "FIRE_IN_NEIGHBOR"
+  },
+  "hardRules": {
+    "softFloorUnderMob": true
+  },
+  "protection": {
+    "verticalDistanceLimit": 24,
+    "blockEntityBreakable": false,
+    "breakTimeoutTicks": 60
+  },
+  "builder": {
+    "enabled": true,
+    "horizontalRange": 6,
+    "dwellTicks": 40,
+    "evaluationIntervalTicks": 30,
+    "pillarEnabled": true,
+    "bridgeSegmentLength": 3,
+    "stairSegmentLength": 2,
+    "failureLimit": 3,
+    "failureCooldownTicks": 60,
+    "materialWeights": {}
+  },
+  "toolCarriers": [
+    "minecraft:zombie",
+    "minecraft:husk",
+    "minecraft:drowned",
+    "minecraft:vindicator",
+    "minecraft:pillager",
+    "minecraft:piglin"
+  ],
+  "toolCarryChance": {
+    "easy": 0.0,
+    "normal": 0.1,
+    "hard": 0.25
+  },
+  "toolTypeWeights": {
+    "pickaxe": 3,
+    "axe": 2,
+    "shovel": 1
+  },
+  "builderCarryChance": {
+    "easy": 0.0,
+    "normal": 0.35,
+    "hard": 0.75
+  },
+  "builderStock": {
+    "normal": [
+      8,
+      16
+    ],
+    "hard": [
+      16,
+      32
+    ]
+  },
+  "builderAdvancedMaterials": [
+    "minecraft:stone_bricks",
+    "minecraft:cobbled_deepslate"
+  ]
+}

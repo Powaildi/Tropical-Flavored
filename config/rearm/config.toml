@@ -11,7 +11,7 @@ improvedMultishot = true
 maxMultishotLevel = 3
 additionalArrowsPerLevel = 1
 acceptMultishot = true
-bowNetheriteVariant = false
+bowNetheriteVariant = true
 chargeBar = true
 playerDrawingSounds = true
 mobDrawingSounds = true
@@ -30,7 +30,7 @@ loadTime = 2.0
 rejectMultishot = true
 acceptPower = true
 acceptInfinity = true
-crossbowNetheriteVariant = false
+crossbowNetheriteVariant = true
 chargeBar = true
 
 [sword]
@@ -59,7 +59,7 @@ chargeBar = true
 
 [trident]
 improvedImpaling = true
-returnToHand = true
+returnToHand = false
 returnFromVoid = true
 chargeBar = true
 

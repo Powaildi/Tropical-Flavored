@@ -5,7 +5,7 @@
         "minecraft:lava_bucket"
     ],
     "result": {
-        "count": 64,
+        "count": 256,
         "id": "minecraft:cobblestone"
     }
 }

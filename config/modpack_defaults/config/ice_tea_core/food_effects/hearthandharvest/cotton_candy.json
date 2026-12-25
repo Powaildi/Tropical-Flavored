@@ -1,0 +1,17 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:levitation",
+            "duration_ticks": 20,
+            "amplifier": 24,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:resistance",
+            "duration_ticks": 80,
+            "amplifier": 3,
+            "probability": 1.0
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "minecraft:regeneration",
+            "duration_ticks": 50,
+            "amplifier": 2,
+            "probability": 1.0
+        }
+    ]
+}

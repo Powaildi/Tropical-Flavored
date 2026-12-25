@@ -2,5 +2,16 @@
     {
         "action": "remove_recipe",
         "id": ["minecraft:map","minecraft:paper","farmersdelight:paper_from_tree_bark","hearthandharvest:paper_from_corn_husks"]
+    },
+    
+    {
+        "action": "remove_recipe",
+        "id": ["chalk:chalk_box"]
+    },
+
+    {
+        "action": "remove_recipe",
+        "id": ["minecraft:wind_charge"]
     }
+
 ]

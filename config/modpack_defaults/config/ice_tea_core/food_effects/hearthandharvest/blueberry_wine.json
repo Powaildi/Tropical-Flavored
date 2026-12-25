@@ -1,0 +1,23 @@
+{
+    "effects": 
+    [
+        {
+            "effect": "hearthandharvest:drunk",
+            "duration_ticks": 3600,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:regeneration",
+            "duration_ticks": 300,
+            "amplifier": 0,
+            "probability": 1.0
+        },
+        {
+            "effect": "minecraft:luck",
+            "duration_ticks": 72000,
+            "amplifier": 1,
+            "probability": 1.0
+        }
+    ]
+}
